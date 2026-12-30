@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import {
   Blocks,
   CheckCircle2,
@@ -7,21 +7,60 @@ import {
   Layers,
   Minus,
   Play,
+  Plus,
+  Search,
   Settings,
   ShieldCheck,
+  Sparkles,
   Square,
   User,
   X,
   Zap,
 } from 'lucide-react';
-import {
-  CLIENT_CONFIG,
-  DEFAULT_MODS,
-  DEFAULT_VERSIONS,
-  type ModEntry,
-} from './config';
+import { CLIENT_CONFIG } from './config';
 
 type Tab = 'home' | 'versions' | 'mods' | 'settings';
+
+interface ManifestMod {
+  slug: string;
+  name: string;
+  category: string;
+  version: string;
+  filename: string;
+  url: string;
+  sha1: string;
+  size: number;
+  enabled: boolean;
+}
+
+interface ManifestShader {
+  slug: string;
+  name: string;
+  version: string;
+  filename: string;
+  url: string;
+}
+
+interface ManifestProfile {
+  id: string;
+  name: string;
+  mcVersion: string;
+  loader: string;
+  mrpack: string;
+  modsCount: number;
+  shadersCount: number;
+  mods: ManifestMod[];
+  shaders: ManifestShader[];
+}
+
+interface ModrinthHit {
+  project_id: string;
+  slug: string;
+  title: string;
+  description: string;
+  downloads: number;
+  icon_url?: string;
+}
 
 async function runWindowAction(action: 'minimize' | 'toggleMaximize' | 'close') {
   try {
@@ -31,32 +70,107 @@ async function runWindowAction(action: 'minimize' | 'toggleMaximize' | 'close') 
     if (action === 'toggleMaximize') await win.toggleMaximize();
     if (action === 'close') await win.close();
   } catch {
-    // Running inside plain Vite browser preview — ignore window controls
+    // Plain browser preview — ignore native window controls
   }
 }
 
 export default function App() {
   const [tab, setTab] = useState<Tab>('home');
-  const [selectedId, setSelectedId] = useState(DEFAULT_VERSIONS[0].id);
-  const [mods, setMods] = useState<ModEntry[]>(DEFAULT_MODS);
+  const [profiles, setProfiles] = useState<ManifestProfile[]>([]);
+  const [selectedId, setSelectedId] = useState('26.2-fabric');
+  const [profileMods, setProfileMods] = useState<Record<string, ManifestMod[]>>({});
   const [ramGb, setRamGb] = useState(4);
-  const [azureId, setAzureId] = useState(CLIENT_CONFIG.azureClientId);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
 
-  const selected =
-    DEFAULT_VERSIONS.find((v) => v.id === selectedId) ?? DEFAULT_VERSIONS[0];
+  // Free live Modrinth search (no API key, no credit card!)
+  const [searchQuery, setSearchQuery] = useState('');
+  const [searchResults, setSearchResults] = useState<ModrinthHit[]>([]);
+  const [searching, setSearching] = useState(false);
 
-  const handlePlay = () => {
-    setStatusMsg(
-      `Preview mode: ready to launch ${selected.name} (${ramGb} GB RAM). Plug in Azure OAuth next!`
-    );
-    window.setTimeout(() => setStatusMsg(null), 4000);
+  const toast = (msg: string) => {
+    setStatusMsg(msg);
+    window.setTimeout(() => setStatusMsg(null), 3500);
   };
 
-  const toggleMod = (id: string) => {
-    setMods((prev) =>
-      prev.map((m) => (m.id === id ? { ...m, enabled: !m.enabled } : m))
-    );
+  useEffect(() => {
+    fetch('/modpack-manifest.json')
+      .then((r) => r.json())
+      .then((data) => {
+        const list: ManifestProfile[] = data.profiles || [];
+        setProfiles(list);
+        const map: Record<string, ManifestMod[]> = {};
+        for (const p of list) map[p.id] = p.mods;
+        setProfileMods(map);
+        if (list.length > 0 && !list.find((p) => p.id === selectedId)) {
+          setSelectedId(list[0].id);
+        }
+      })
+      .catch(() => {
+        toast('Could not load modpack-manifest.json');
+      });
+  }, []);
+
+  const selected = profiles.find((p) => p.id === selectedId) ?? profiles[0];
+  const activeMods = selected ? profileMods[selected.id] ?? [] : [];
+
+  const toggleMod = (slug: string) => {
+    if (!selected) return;
+    setProfileMods((prev) => ({
+      ...prev,
+      [selected.id]: (prev[selected.id] ?? []).map((m) =>
+        m.slug === slug ? { ...m, enabled: !m.enabled } : m
+      ),
+    }));
+  };
+
+  const handleSearchModrinth = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!searchQuery.trim() || !selected) return;
+    setSearching(true);
+    try {
+      const facets = encodeURIComponent(
+        JSON.stringify([
+          ['project_type:mod'],
+          ['categories:fabric'],
+          [`versions:${selected.mcVersion}`],
+        ])
+      );
+      const url = `https://api.modrinth.com/v2/search?query=${encodeURIComponent(
+        searchQuery.trim()
+      )}&facets=${facets}&limit=8`;
+      const res = await fetch(url);
+      const data = await res.json();
+      setSearchResults(data.hits || []);
+    } catch {
+      toast('Modrinth search failed — check internet connection.');
+    } finally {
+      setSearching(false);
+    }
+  };
+
+  const addModFromSearch = (hit: ModrinthHit) => {
+    if (!selected) return;
+    const exists = activeMods.some((m) => m.slug === hit.slug);
+    if (exists) {
+      toast(`${hit.title} is already in ${selected.name}!`);
+      return;
+    }
+    const newMod: ManifestMod = {
+      slug: hit.slug,
+      name: hit.title,
+      category: 'Added',
+      version: 'latest',
+      filename: `${hit.slug}.jar`,
+      url: `https://modrinth.com/mod/${hit.slug}`,
+      sha1: '',
+      size: 0,
+      enabled: true,
+    };
+    setProfileMods((prev) => ({
+      ...prev,
+      [selected.id]: [newMod, ...(prev[selected.id] ?? [])],
+    }));
+    toast(`Added ${hit.title} to ${selected.name}!`);
   };
 
   const navItems: { id: Tab; label: string; icon: React.ReactNode }[] = [
@@ -87,7 +201,6 @@ export default function App() {
           </span>
         </div>
 
-        {/* Center Navigation Pills */}
         <nav className="flex items-center gap-1 rounded-xl border border-slate-700/40 bg-[#081022]/80 p-1">
           {navItems.map((item) => {
             const active = tab === item.id;
@@ -108,16 +221,11 @@ export default function App() {
           })}
         </nav>
 
-        {/* Account & Window Controls */}
         <div className="flex items-center gap-2">
-          <button
-            onClick={() => setTab('settings')}
-            className="flex cursor-pointer items-center gap-2 rounded-lg border border-sky-400/20 bg-blue-500/10 px-3 py-1.5 text-xs text-sky-200 transition hover:bg-blue-500/20"
-            title="Microsoft Sign-In (configure Azure Client ID in Settings)"
-          >
+          <div className="flex items-center gap-1.5 rounded-lg border border-sky-400/20 bg-blue-500/10 px-3 py-1.5 text-xs text-sky-200">
             <User className="h-3.5 w-3.5" />
-            <span>{azureId ? 'Sign In' : 'Dev Mode'}</span>
-          </button>
+            <span>No Login Needed</span>
+          </div>
 
           <div className="ml-2 flex items-center gap-1 border-l border-slate-700/50 pl-2">
             <button
@@ -146,14 +254,13 @@ export default function App() {
       <main className="flex-1 overflow-y-auto p-6">
         {tab === 'home' && (
           <div className="mx-auto flex h-full max-w-5xl flex-col justify-between gap-6">
-            {/* Hero Banner Card */}
             <section className="glass-panel relative overflow-hidden rounded-3xl p-8">
               <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-blue-600/25 blur-3xl" />
               <div className="relative flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
                 <div className="max-w-lg space-y-4">
                   <div className="inline-flex items-center gap-2 rounded-full border border-sky-400/25 bg-sky-500/10 px-3 py-1 text-[11px] font-medium text-sky-300">
                     <Zap className="h-3.5 w-3.5" />
-                    Built with Rust + Tauri • Instant CSS Hot Reload
+                    100% Free Modpack • Zero Azure / Zero Card
                   </div>
                   <h1 className="font-display text-4xl font-bold tracking-tight text-white">
                     Play faster with{' '}
@@ -162,29 +269,31 @@ export default function App() {
                     </span>
                   </h1>
                   <p className="text-sm leading-relaxed text-slate-300/85">
-                    {CLIENT_CONFIG.tagline}. Clean electric-blue interface,
-                    Fabric mod profiles, and Discord Rich Presence ready out of
-                    the box.
+                    Verified Fabric FPS mods, Iris shaders (Complementary, BSL,
+                    MakeUp), clean HUD, and live Modrinth mod search built in.
                   </p>
 
                   <div className="flex flex-wrap items-center gap-3 pt-2">
                     <button
-                      onClick={handlePlay}
+                      onClick={() =>
+                        toast(
+                          `Ready: ${selected?.mrpack ?? 'modpack'} (${activeMods.filter((m) => m.enabled).length} mods)`
+                        )
+                      }
                       className="play-btn flex cursor-pointer items-center gap-2.5 rounded-xl px-7 py-3 text-sm font-semibold text-white"
                     >
                       <Play className="h-4 w-4 fill-current" />
-                      PLAY {selected.name.toUpperCase()}
+                      {selected ? `OPEN ${selected.name.toUpperCase()}` : 'LOADING...'}
                     </button>
                     <button
-                      onClick={() => setTab('versions')}
+                      onClick={() => setTab('mods')}
                       className="cursor-pointer rounded-xl border border-slate-600/50 bg-white/5 px-4 py-3 text-xs font-medium text-slate-200 transition hover:border-sky-400/40 hover:bg-white/10"
                     >
-                      Switch Version
+                      Browse & Add Mods
                     </button>
                   </div>
                 </div>
 
-                {/* Fusion B Hero Emblem */}
                 <div className="relative hidden md:flex">
                   <img
                     src="/logo-hero.png"
@@ -195,44 +304,43 @@ export default function App() {
               </div>
             </section>
 
-            {/* Quick Status Row */}
             <section className="grid grid-cols-1 gap-4 sm:grid-cols-3">
               <div className="glass-card rounded-2xl p-5">
                 <div className="flex items-center justify-between text-xs text-slate-400">
-                  <span>Selected Profile</span>
+                  <span>Selected Pack</span>
                   <Layers className="h-4 w-4 text-sky-400" />
                 </div>
                 <p className="font-display mt-2 text-lg font-semibold text-white">
-                  {selected.name}
+                  {selected?.name ?? 'Loading...'}
                 </p>
                 <p className="font-mono-tech mt-1 text-[11px] text-sky-300/80">
-                  {selected.loader} • {selected.modsCount} mods
+                  {selected?.modsCount ?? 0} mods • {selected?.shadersCount ?? 0} shaders
                 </p>
               </div>
 
               <div className="glass-card rounded-2xl p-5">
                 <div className="flex items-center justify-between text-xs text-slate-400">
-                  <span>Allocated RAM</span>
-                  <Cpu className="h-4 w-4 text-sky-400" />
+                  <span>Shaders Included</span>
+                  <Sparkles className="h-4 w-4 text-sky-400" />
                 </div>
                 <p className="font-display mt-2 text-lg font-semibold text-white">
-                  {ramGb}.0 GB
+                  Iris + 3 Packs
                 </p>
                 <p className="font-mono-tech mt-1 text-[11px] text-slate-400">
-                  Adjust anytime in Settings
+                  Complementary • BSL • MakeUp
                 </p>
               </div>
 
               <div className="glass-card rounded-2xl p-5">
                 <div className="flex items-center justify-between text-xs text-slate-400">
-                  <span>Microsoft Auth</span>
+                  <span>Auth & Cost</span>
                   <ShieldCheck className="h-4 w-4 text-sky-400" />
                 </div>
                 <p className="font-display mt-2 text-lg font-semibold text-white">
-                  {azureId ? 'Client ID Set' : 'Awaiting Azure ID'}
+                  $0 Forever
                 </p>
                 <p className="font-mono-tech mt-1 text-[11px] text-slate-400">
-                  {azureId ? 'Ready for OAuth flow' : 'One-line config in Settings'}
+                  Uses your own MC launcher
                 </p>
               </div>
             </section>
@@ -242,35 +350,31 @@ export default function App() {
         {tab === 'versions' && (
           <div className="mx-auto max-w-5xl space-y-4">
             <h2 className="font-display text-xl font-bold text-white">
-              Minecraft Profiles
+              Verified K Client Modpacks
             </h2>
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-              {DEFAULT_VERSIONS.map((v) => {
-                const isSelected = v.id === selectedId;
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+              {profiles.map((p) => {
+                const isSelected = p.id === selectedId;
                 return (
                   <button
-                    key={v.id}
-                    onClick={() => setSelectedId(v.id)}
-                    className={`glass-card flex cursor-pointer items-center justify-between rounded-2xl p-5 text-left ${
+                    key={p.id}
+                    onClick={() => setSelectedId(p.id)}
+                    className={`glass-card flex cursor-pointer flex-col justify-between gap-3 rounded-2xl p-5 text-left ${
                       isSelected ? '!border-sky-400/70 !bg-blue-600/15' : ''
                     }`}
                   >
-                    <div>
-                      <div className="flex items-center gap-2">
-                        <span className="font-display text-base font-semibold text-white">
-                          {v.name}
-                        </span>
-                        <span className="font-mono-tech rounded-full bg-sky-500/15 px-2 py-0.5 text-[10px] text-sky-300">
-                          {v.tag}
-                        </span>
-                      </div>
-                      <p className="mt-1 text-xs text-slate-400">
-                        {v.loader} • {v.modsCount} bundled mods • {v.lastPlayed}
-                      </p>
+                    <div className="flex w-full items-center justify-between">
+                      <span className="font-display text-base font-semibold text-white">
+                        {p.name}
+                      </span>
+                      {isSelected && (
+                        <CheckCircle2 className="h-5 w-5 text-sky-400" />
+                      )}
                     </div>
-                    {isSelected && (
-                      <CheckCircle2 className="h-5 w-5 text-sky-400" />
-                    )}
+                    <p className="font-mono-tech text-[11px] text-sky-300">
+                      {p.modsCount} mods • {p.shadersCount} shaders
+                    </p>
+                    <p className="text-[11px] text-slate-400">{p.mrpack}</p>
                   </button>
                 );
               })}
@@ -279,31 +383,93 @@ export default function App() {
         )}
 
         {tab === 'mods' && (
-          <div className="mx-auto max-w-5xl space-y-4">
+          <div className="mx-auto max-w-5xl space-y-5">
+            {/* Free Live Modrinth Search Bar */}
+            <form
+              onSubmit={handleSearchModrinth}
+              className="glass-panel flex items-center gap-3 rounded-2xl p-3"
+            >
+              <Search className="ml-2 h-4 w-4 text-sky-400" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={`Search free Modrinth mods for ${selected?.name ?? 'Fabric'}... (e.g. Replay Mod, Axiom, Voice Chat)`}
+                className="flex-1 bg-transparent text-xs text-white placeholder:text-slate-500 focus:outline-none"
+              />
+              <button
+                type="submit"
+                disabled={searching}
+                className="cursor-pointer rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-blue-500 disabled:opacity-60"
+              >
+                {searching ? 'Searching...' : 'Search'}
+              </button>
+            </form>
+
+            {searchResults.length > 0 && (
+              <div className="space-y-2">
+                <div className="flex items-center justify-between">
+                  <h3 className="text-xs font-semibold tracking-wider text-sky-300 uppercase">
+                    Modrinth Results (100% Free)
+                  </h3>
+                  <button
+                    onClick={() => setSearchResults([])}
+                    className="cursor-pointer text-[11px] text-slate-400 hover:text-white"
+                  >
+                    Clear
+                  </button>
+                </div>
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                  {searchResults.map((hit) => (
+                    <div
+                      key={hit.project_id}
+                      className="glass-card flex items-start justify-between gap-3 rounded-2xl p-3.5"
+                    >
+                      <div className="min-w-0">
+                        <p className="truncate text-sm font-semibold text-white">
+                          {hit.title}
+                        </p>
+                        <p className="mt-0.5 line-clamp-2 text-[11px] text-slate-400">
+                          {hit.description}
+                        </p>
+                      </div>
+                      <button
+                        onClick={() => addModFromSearch(hit)}
+                        className="flex shrink-0 cursor-pointer items-center gap-1 rounded-lg bg-sky-500/20 px-2.5 py-1.5 text-[11px] font-semibold text-sky-300 transition hover:bg-sky-500/30"
+                      >
+                        <Plus className="h-3.5 w-3.5" /> Add
+                      </button>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
+
             <h2 className="font-display text-xl font-bold text-white">
-              Bundled Mods ({mods.filter((m) => m.enabled).length} enabled)
+              {selected?.name ?? 'Profile'} Mods (
+              {activeMods.filter((m) => m.enabled).length} enabled)
             </h2>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {mods.map((mod) => (
+              {activeMods.map((mod) => (
                 <div
-                  key={mod.id}
-                  className="glass-card flex items-start justify-between gap-4 rounded-2xl p-4"
+                  key={mod.slug}
+                  className="glass-card flex items-center justify-between gap-4 rounded-2xl p-4"
                 >
-                  <div>
+                  <div className="min-w-0">
                     <div className="flex items-center gap-2">
-                      <span className="text-sm font-semibold text-white">
+                      <span className="truncate text-sm font-semibold text-white">
                         {mod.name}
                       </span>
-                      <span className="font-mono-tech rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-sky-300">
+                      <span className="font-mono-tech shrink-0 rounded bg-slate-800 px-1.5 py-0.5 text-[10px] text-sky-300">
                         {mod.category}
                       </span>
                     </div>
-                    <p className="mt-1 text-xs text-slate-400">
-                      {mod.description}
+                    <p className="font-mono-tech mt-0.5 truncate text-[11px] text-slate-400">
+                      {mod.version}
                     </p>
                   </div>
                   <button
-                    onClick={() => toggleMod(mod.id)}
+                    onClick={() => toggleMod(mod.slug)}
                     className={`h-6 w-11 shrink-0 cursor-pointer rounded-full p-0.5 transition ${
                       mod.enabled ? 'bg-blue-600' : 'bg-slate-700'
                     }`}
@@ -329,7 +495,7 @@ export default function App() {
             <div className="glass-card space-y-3 rounded-2xl p-5">
               <div className="flex items-center justify-between">
                 <label className="text-sm font-semibold text-white">
-                  Allocated Memory (RAM)
+                  Recommended RAM
                 </label>
                 <span className="font-mono-tech text-sm font-semibold text-sky-300">
                   {ramGb} GB
@@ -345,31 +511,25 @@ export default function App() {
                 className="w-full accent-blue-500"
               />
               <p className="text-xs text-slate-400">
-                4 GB – 6 GB is ideal for most Fabric mod profiles.
+                4 GB – 6 GB is ideal with Iris shaders enabled.
               </p>
             </div>
 
-            <div className="glass-card space-y-3 rounded-2xl p-5">
-              <label className="text-sm font-semibold text-white">
-                Azure / Microsoft Application (Client) ID
-              </label>
-              <input
-                type="text"
-                value={azureId}
-                onChange={(e) => setAzureId(e.target.value)}
-                placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
-                className="font-mono-tech w-full rounded-xl border border-slate-700/70 bg-[#050a18] px-3.5 py-2.5 text-xs text-sky-200 placeholder:text-slate-600 focus:border-sky-400/60 focus:outline-none"
-              />
-              <p className="text-xs text-slate-400">
-                Free from Azure Portal (no credit card needed). Never add a
-                client secret inside a desktop app—use Device Code / PKCE.
+            <div className="glass-card space-y-2 rounded-2xl p-5">
+              <div className="flex items-center gap-2 text-sm font-semibold text-white">
+                <Cpu className="h-4 w-4 text-sky-400" />
+                Zero-Card / Zero-Azure Mode
+              </div>
+              <p className="text-xs leading-relaxed text-slate-400">
+                K Client ships as verified Modrinth <code className="text-sky-300">.mrpack</code>{' '}
+                archives—import them into Prism Launcher, Modrinth App, or
+                OneClient and sign in safely using the launcher you already own.
               </p>
             </div>
           </div>
         )}
       </main>
 
-      {/* Toast Notification */}
       {statusMsg && (
         <div className="fixed right-6 bottom-6 rounded-xl border border-sky-400/35 bg-[#09152e]/95 px-4 py-3 text-xs text-sky-200 shadow-2xl backdrop-blur-xl">
           {statusMsg}
