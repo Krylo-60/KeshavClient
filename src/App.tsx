@@ -297,7 +297,7 @@ export default function App() {
                 <div className="relative hidden md:flex">
                   <img
                     src="/logo-hero.png"
-                    alt="K Client Emblem"
+                    alt="Kushu Client Emblem"
                     className="h-52 w-52 object-contain drop-shadow-[0_0_40px_rgba(37,99,235,0.55)]"
                   />
                 </div>
@@ -350,7 +350,7 @@ export default function App() {
         {tab === 'versions' && (
           <div className="mx-auto max-w-5xl space-y-4">
             <h2 className="font-display text-xl font-bold text-white">
-              Verified K Client Modpacks
+              Verified Kushu Client Modpacks
             </h2>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
               {profiles.map((p) => {
@@ -521,7 +521,7 @@ export default function App() {
                 Zero-Card / Zero-Azure Mode
               </div>
               <p className="text-xs leading-relaxed text-slate-400">
-                K Client ships as verified Modrinth <code className="text-sky-300">.mrpack</code>{' '}
+                Kushu Client ships as verified Modrinth <code className="text-sky-300">.mrpack</code>{' '}
                 archives—import them into Prism Launcher, Modrinth App, or
                 OneClient and sign in safely using the launcher you already own.
               </p>
