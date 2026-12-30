@@ -1,0 +1,842 @@
+{
+  "brandName": "K Client",
+  "packVersion": "1.0.0",
+  "fabricLoader": "0.20.1",
+  "profiles": [
+    {
+      "id": "1.21.1-fabric",
+      "name": "1.21.1 Fabric",
+      "mcVersion": "1.21.1",
+      "loader": "Fabric",
+      "mrpack": "KClient-1.21.1-Fabric-1.0.0.mrpack",
+      "modsCount": 23,
+      "shadersCount": 3,
+      "mods": [
+        {
+          "slug": "fabric-api",
+          "name": "Fabric API",
+          "category": "Core",
+          "version": "0.116.19+1.21.1",
+          "filename": "fabric-api-0.116.19+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+          "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+          "size": 2453994,
+          "enabled": true
+        },
+        {
+          "slug": "fabric-language-kotlin",
+          "name": "Fabric Language Kotlin",
+          "category": "Core",
+          "version": "1.14.4+kotlin.2.5.0",
+          "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+          "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+          "size": 8344584,
+          "enabled": true
+        },
+        {
+          "slug": "cloth-config",
+          "name": "Cloth Config API",
+          "category": "Core",
+          "version": "15.0.166+fabric",
+          "filename": "cloth-config-15.0.166-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar",
+          "sha1": "7953cdac56f2849b7232c68e8bebb9168c8e312f",
+          "size": 1157952,
+          "enabled": true
+        },
+        {
+          "slug": "yacl",
+          "name": "YetAnotherConfigLib",
+          "category": "Core",
+          "version": "3.8.2+1.21.1-fabric",
+          "filename": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+          "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0",
+          "size": 1131265,
+          "enabled": true
+        },
+        {
+          "slug": "sodium",
+          "name": "Sodium",
+          "category": "Performance",
+          "version": "mc1.21.1-0.8.15-fabric",
+          "filename": "sodium-fabric-0.8.15+mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+          "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
+          "size": 1578370,
+          "enabled": true
+        },
+        {
+          "slug": "lithium",
+          "name": "Lithium",
+          "category": "Performance",
+          "version": "mc1.21.1-0.15.4-fabric",
+          "filename": "lithium-fabric-0.15.4+mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+          "sha1": "7d82a004403b7780d4443d8e40361a55cfd0ae63",
+          "size": 797454,
+          "enabled": true
+        },
+        {
+          "slug": "ferrite-core",
+          "name": "FerriteCore",
+          "category": "Performance",
+          "version": "7.0.3-fabric",
+          "filename": "ferritecore-7.0.3-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/sOzRw3CG/ferritecore-7.0.3-fabric.jar",
+          "sha1": "a8a6a34fcda177da2828cedef44e0e538cf78aad",
+          "size": 123450,
+          "enabled": true
+        },
+        {
+          "slug": "immediatelyfast",
+          "name": "ImmediatelyFast",
+          "category": "Performance",
+          "version": "1.6.16+1.21.1-fabric",
+          "filename": "ImmediatelyFast-Fabric-1.6.16+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/ttpvWBTI/ImmediatelyFast-Fabric-1.6.16%2B1.21.1.jar",
+          "sha1": "f2000731fb13e2b33093989edea7eb73f559db75",
+          "size": 341187,
+          "enabled": true
+        },
+        {
+          "slug": "entityculling",
+          "name": "Entity Culling",
+          "category": "Performance",
+          "version": "1.12.3",
+          "filename": "entityculling-fabric-1.12.3-mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/THpz6wLh/entityculling-fabric-1.12.3-mc1.21.1.jar",
+          "sha1": "f4e1efe2c9423c83b9caa61b19f82634a8d18528",
+          "size": 1536680,
+          "enabled": true
+        },
+        {
+          "slug": "modernfix",
+          "name": "ModernFix",
+          "category": "Performance",
+          "version": "5.25.1+mc1.21.1",
+          "filename": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/NnNX8LBn/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
+          "sha1": "4ab39e9c736e7204146792c545ec5b29fc0a3872",
+          "size": 471258,
+          "enabled": true
+        },
+        {
+          "slug": "iris",
+          "name": "Iris Shaders",
+          "category": "Visuals",
+          "version": "1.8.14-beta.1+1.21.1-fabric",
+          "filename": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+          "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
+          "size": 2791343,
+          "enabled": true
+        },
+        {
+          "slug": "lambdynamiclights",
+          "name": "LambDynamicLights",
+          "category": "Visuals",
+          "version": "4.8.12+1.21.1",
+          "filename": "lambdynamiclights-4.8.12+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+          "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+          "size": 2023379,
+          "enabled": true
+        },
+        {
+          "slug": "3dskinlayers",
+          "name": "3D Skin Layers",
+          "category": "Visuals",
+          "version": "1.12.0",
+          "filename": "skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/F3qZNvUC/skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+          "sha1": "91d1a15abc91f1cd3970d27181b80cd04c206b88",
+          "size": 1915293,
+          "enabled": true
+        },
+        {
+          "slug": "continuity",
+          "name": "Continuity",
+          "category": "Visuals",
+          "version": "3.0.0+1.21",
+          "filename": "continuity-3.0.0+1.21.jar",
+          "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
+          "sha1": "c7f09b53512604c2ba6803b1247bc70e4d0f8f8c",
+          "size": 1014044,
+          "enabled": true
+        },
+        {
+          "slug": "modmenu",
+          "name": "Mod Menu",
+          "category": "HUD",
+          "version": "11.0.5",
+          "filename": "modmenu-11.0.5.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+          "sha1": "2321d890a25b5985eba576d7cd8fe9a9c136e33d",
+          "size": 975846,
+          "enabled": true
+        },
+        {
+          "slug": "zoomify",
+          "name": "Zoomify",
+          "category": "HUD",
+          "version": "2.15.2+1.21.1",
+          "filename": "zoomify-2.15.2+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/6jrMC48Z/zoomify-2.15.2%2B1.21.1.jar",
+          "sha1": "9ec9c47e1d3465ea0cbd595b6d9d12227239c9a6",
+          "size": 872937,
+          "enabled": true
+        },
+        {
+          "slug": "appleskin",
+          "name": "AppleSkin",
+          "category": "HUD",
+          "version": "3.0.6+mc1.21",
+          "filename": "appleskin-fabric-mc1.21-3.0.6.jar",
+          "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
+          "sha1": "97452cfadfde1f8f8c67838643019eabafa58fbb",
+          "size": 1082585,
+          "enabled": true
+        },
+        {
+          "slug": "betterf3",
+          "name": "BetterF3",
+          "category": "HUD",
+          "version": "11.0.3",
+          "filename": "BetterF3-11.0.3-Fabric-1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/phATjGhF/BetterF3-11.0.3-Fabric-1.21.1.jar",
+          "sha1": "22442f5594bd537ab603cb36fba70363ebb7992a",
+          "size": 1810710,
+          "enabled": true
+        },
+        {
+          "slug": "statuseffecttimer",
+          "name": "Status Effect Timer",
+          "category": "HUD",
+          "version": "2.0.0+1.21",
+          "filename": "statuseffecttimer-2.0.0+1.21.jar",
+          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/dcLJGbbM/statuseffecttimer-2.0.0%2B1.21.jar",
+          "sha1": "ea27acdd8d49f0881a7df1e61c95b768eb210ac6",
+          "size": 15657,
+          "enabled": true
+        },
+        {
+          "slug": "mouse-tweaks",
+          "name": "Mouse Tweaks",
+          "category": "QoL",
+          "version": "1.21-2.26-fabric",
+          "filename": "MouseTweaks-fabric-mc1.21-2.26.jar",
+          "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/ylmBQ38A/MouseTweaks-fabric-mc1.21-2.26.jar",
+          "sha1": "ee81af33a5606ef2cd057e075833d7c69836c210",
+          "size": 75984,
+          "enabled": true
+        },
+        {
+          "slug": "jade",
+          "name": "Jade",
+          "category": "QoL",
+          "version": "15.10.6+fabric",
+          "filename": "Jade-1.21.1-Fabric-15.10.6.jar",
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/adpNvTZS/Jade-1.21.1-Fabric-15.10.6.jar",
+          "sha1": "bed67c605cbc991f474b270581cfa04ed48228df",
+          "size": 740746,
+          "enabled": true
+        },
+        {
+          "slug": "shulkerboxtooltip",
+          "name": "Shulker Box Tooltip",
+          "category": "QoL",
+          "version": "5.1.9+1.21.1-fabric",
+          "filename": "shulkerboxtooltip-fabric-5.1.9+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/NSrItCES/shulkerboxtooltip-fabric-5.1.9%2B1.21.1.jar",
+          "sha1": "3f119c2fe561235f5af384fba4dd7a4b6f1617c2",
+          "size": 379091,
+          "enabled": true
+        },
+        {
+          "slug": "emi",
+          "name": "EMI",
+          "category": "QoL",
+          "version": "1.1.24+1.21.1+fabric",
+          "filename": "emi-1.1.24+1.21.1+fabric.jar",
+          "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/on5GT1qh/emi-1.1.24%2B1.21.1%2Bfabric.jar",
+          "sha1": "6abcf2a10a629e401bff73a8fd1ad328a72b1482",
+          "size": 1098223,
+          "enabled": true
+        }
+      ],
+      "shaders": [
+        {
+          "slug": "complementary-reimagined",
+          "name": "Complementary Reimagined",
+          "version": "r5.10.1",
+          "filename": "ComplementaryReimagined_r5.10.1.zip",
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+          "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+          "size": 567666
+        },
+        {
+          "slug": "bsl-shaders",
+          "name": "BSL Shaders",
+          "version": "10.1.10",
+          "filename": "BSL_v10.1.10.zip",
+          "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+          "sha1": "c9e4e5a1b3be923201347335a8e3fbd152b4147e",
+          "size": 1137708
+        },
+        {
+          "slug": "makeup-ultra-fast-shaders",
+          "name": "MakeUp - Ultra Fast",
+          "version": "9.6c",
+          "filename": "MakeUp-UltraFast-9.6c.zip",
+          "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/ymrhTBZ7/MakeUp-UltraFast-9.6c.zip",
+          "sha1": "57b04255bfc188959785c4404c95491aebb6d28d",
+          "size": 407003
+        }
+      ]
+    },
+    {
+      "id": "1.21.11-fabric",
+      "name": "1.21.11 Fabric",
+      "mcVersion": "1.21.11",
+      "loader": "Fabric",
+      "mrpack": "KClient-1.21.11-Fabric-1.0.0.mrpack",
+      "modsCount": 21,
+      "shadersCount": 3,
+      "mods": [
+        {
+          "slug": "fabric-api",
+          "name": "Fabric API",
+          "category": "Core",
+          "version": "0.141.7+1.21.11",
+          "filename": "fabric-api-0.141.7+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+          "sha1": "e5805026aba354802b6117cc69ec483650909a73",
+          "size": 2426111,
+          "enabled": true
+        },
+        {
+          "slug": "fabric-language-kotlin",
+          "name": "Fabric Language Kotlin",
+          "category": "Core",
+          "version": "1.14.4+kotlin.2.5.0",
+          "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+          "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+          "size": 8344584,
+          "enabled": true
+        },
+        {
+          "slug": "cloth-config",
+          "name": "Cloth Config API",
+          "category": "Core",
+          "version": "21.11.169+fabric",
+          "filename": "cloth-config-21.11.169-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/H5PKdRcX/cloth-config-21.11.169-fabric.jar",
+          "sha1": "306a8264fc7c76881689f112134676177d7d7a57",
+          "size": 1149266,
+          "enabled": true
+        },
+        {
+          "slug": "yacl",
+          "name": "YetAnotherConfigLib",
+          "category": "Core",
+          "version": "3.8.2+1.21.11-fabric",
+          "filename": "yet_another_config_lib_v3-3.8.2+1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/pHWDw3Vc/yet_another_config_lib_v3-3.8.2%2B1.21.11-fabric.jar",
+          "sha1": "f99cda70903f16dd6927a276150b2762b4d5ab66",
+          "size": 1126948,
+          "enabled": true
+        },
+        {
+          "slug": "sodium",
+          "name": "Sodium",
+          "category": "Performance",
+          "version": "mc1.21.11-0.8.15-fabric",
+          "filename": "sodium-fabric-0.8.15+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar",
+          "sha1": "16491ddd2d516aef2d1c59a018630883911e3ff4",
+          "size": 1915377,
+          "enabled": true
+        },
+        {
+          "slug": "lithium",
+          "name": "Lithium",
+          "category": "Performance",
+          "version": "mc1.21.11-0.21.4-fabric",
+          "filename": "lithium-fabric-0.21.4+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar",
+          "sha1": "203bdcb26e97b3217b045e1182651a7d7b6462ec",
+          "size": 900462,
+          "enabled": true
+        },
+        {
+          "slug": "ferrite-core",
+          "name": "FerriteCore",
+          "category": "Performance",
+          "version": "8.2.0-fabric",
+          "filename": "ferritecore-8.2.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar",
+          "sha1": "c2e2f5e008f5bc9f401dfad8ca94909917006b65",
+          "size": 80138,
+          "enabled": true
+        },
+        {
+          "slug": "immediatelyfast",
+          "name": "ImmediatelyFast",
+          "category": "Performance",
+          "version": "1.14.5+1.21.11-fabric",
+          "filename": "ImmediatelyFast-Fabric-1.14.5+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/cXgZrUSN/ImmediatelyFast-Fabric-1.14.5%2B1.21.11.jar",
+          "sha1": "1c5127e6096abc35e7b0aaac2204735e9d2368f1",
+          "size": 310965,
+          "enabled": true
+        },
+        {
+          "slug": "entityculling",
+          "name": "Entity Culling",
+          "category": "Performance",
+          "version": "1.12.3",
+          "filename": "entityculling-fabric-1.12.3-mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/TEVSrwME/entityculling-fabric-1.12.3-mc1.21.11.jar",
+          "sha1": "05bc7ea2e52c1481228027a7fbea527e2d3ffecb",
+          "size": 1546562,
+          "enabled": true
+        },
+        {
+          "slug": "iris",
+          "name": "Iris Shaders",
+          "category": "Visuals",
+          "version": "1.10.8+1.21.11-fabric",
+          "filename": "iris-fabric-1.10.8+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/ka9PDlsN/iris-fabric-1.10.8%2Bmc1.21.11.jar",
+          "sha1": "acfbe6d065b6c35d85c14da04d35e073363f3acf",
+          "size": 2807718,
+          "enabled": true
+        },
+        {
+          "slug": "lambdynamiclights",
+          "name": "LambDynamicLights",
+          "category": "Visuals",
+          "version": "4.9.1+1.21.11",
+          "filename": "lambdynamiclights-4.9.1+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/5Tp7kdU0/lambdynamiclights-4.9.1%2B1.21.11.jar",
+          "sha1": "f22487846158f62b3485a5a0723ba048326ac00f",
+          "size": 2144865,
+          "enabled": true
+        },
+        {
+          "slug": "3dskinlayers",
+          "name": "3D Skin Layers",
+          "category": "Visuals",
+          "version": "1.12.0",
+          "filename": "skinlayers3d-fabric-1.12.0-mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/3hDVDLMp/skinlayers3d-fabric-1.12.0-mc1.21.11.jar",
+          "sha1": "672b3debe525af671fe35ca346ee388261d75e3e",
+          "size": 1914949,
+          "enabled": true
+        },
+        {
+          "slug": "continuity",
+          "name": "Continuity",
+          "category": "Visuals",
+          "version": "3.0.1-beta.1+1.21.11",
+          "filename": "continuity-3.0.1-beta.1+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mX1iknM1/continuity-3.0.1-beta.1%2B1.21.11.jar",
+          "sha1": "51d34c3f2035db0c7fca321b2d94f01b5167707c",
+          "size": 997125,
+          "enabled": true
+        },
+        {
+          "slug": "modmenu",
+          "name": "Mod Menu",
+          "category": "HUD",
+          "version": "17.0.1",
+          "filename": "modmenu-17.0.1.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/cLkYaVuL/modmenu-17.0.1.jar",
+          "sha1": "d5612d70bda58e0179b177ca9990e57471e67d19",
+          "size": 960882,
+          "enabled": true
+        },
+        {
+          "slug": "zoomify",
+          "name": "Zoomify",
+          "category": "HUD",
+          "version": "2.15.2+1.21.11",
+          "filename": "zoomify-2.15.2+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/gI5KZI8V/zoomify-2.15.2%2B1.21.11.jar",
+          "sha1": "e1f738a9026e9f087d96861935f994b010b8131a",
+          "size": 873443,
+          "enabled": true
+        },
+        {
+          "slug": "appleskin",
+          "name": "AppleSkin",
+          "category": "HUD",
+          "version": "3.0.8+mc1.21.11",
+          "filename": "appleskin-fabric-mc1.21.11-3.0.8.jar",
+          "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/59ti1rvg/appleskin-fabric-mc1.21.11-3.0.8.jar",
+          "sha1": "441fdbf4e9c34fb61517ceb8e15618950dc4d314",
+          "size": 180107,
+          "enabled": true
+        },
+        {
+          "slug": "betterf3",
+          "name": "BetterF3",
+          "category": "HUD",
+          "version": "17.0.0",
+          "filename": "BetterF3-17.0.0-Fabric-1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/Qw1nhj7u/BetterF3-17.0.0-Fabric-1.21.11.jar",
+          "sha1": "e1c57a6377d12d6d26c039d317eec00ae7f08e2b",
+          "size": 1714229,
+          "enabled": true
+        },
+        {
+          "slug": "statuseffecttimer",
+          "name": "Status Effect Timer",
+          "category": "HUD",
+          "version": "2.0.0+1.21.6",
+          "filename": "statuseffecttimer-2.0.0+1.21.6.jar",
+          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/bARFUUiZ/statuseffecttimer-2.0.0%2B1.21.6.jar",
+          "sha1": "a7eca0f6869c0b86f50a4088ab359afbce2411eb",
+          "size": 15449,
+          "enabled": true
+        },
+        {
+          "slug": "mouse-tweaks",
+          "name": "Mouse Tweaks",
+          "category": "QoL",
+          "version": "1.21.11-2.30-fabric",
+          "filename": "MouseTweaks-fabric-mc1.21.11-2.30.jar",
+          "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/i1duwnJl/MouseTweaks-fabric-mc1.21.11-2.30.jar",
+          "sha1": "86515de45fe960bd717deea0954055106e857b81",
+          "size": 75618,
+          "enabled": true
+        },
+        {
+          "slug": "jade",
+          "name": "Jade",
+          "category": "QoL",
+          "version": "21.1.6+fabric",
+          "filename": "Jade-1.21.11-Fabric-21.1.6.jar",
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/swJhAyak/Jade-1.21.11-Fabric-21.1.6.jar",
+          "sha1": "b48b23fe3b9175641bd63ce5c3373977f8f15723",
+          "size": 950484,
+          "enabled": true
+        },
+        {
+          "slug": "shulkerboxtooltip",
+          "name": "Shulker Box Tooltip",
+          "category": "QoL",
+          "version": "5.2.16+1.21.11-fabric",
+          "filename": "shulkerboxtooltip-fabric-5.2.16+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/rZovgkWT/shulkerboxtooltip-fabric-5.2.16%2B1.21.11.jar",
+          "sha1": "3f889de77a0aec69ffcfd28bf6fb2c077443788a",
+          "size": 389259,
+          "enabled": true
+        }
+      ],
+      "shaders": [
+        {
+          "slug": "complementary-reimagined",
+          "name": "Complementary Reimagined",
+          "version": "r5.10.1",
+          "filename": "ComplementaryReimagined_r5.10.1.zip",
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+          "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+          "size": 567666
+        },
+        {
+          "slug": "bsl-shaders",
+          "name": "BSL Shaders",
+          "version": "10.1.10",
+          "filename": "BSL_v10.1.10.zip",
+          "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+          "sha1": "c9e4e5a1b3be923201347335a8e3fbd152b4147e",
+          "size": 1137708
+        },
+        {
+          "slug": "makeup-ultra-fast-shaders",
+          "name": "MakeUp - Ultra Fast",
+          "version": "9.6c",
+          "filename": "MakeUp-UltraFast-9.6c.zip",
+          "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/ymrhTBZ7/MakeUp-UltraFast-9.6c.zip",
+          "sha1": "57b04255bfc188959785c4404c95491aebb6d28d",
+          "size": 407003
+        }
+      ]
+    },
+    {
+      "id": "26.2-fabric",
+      "name": "26.2 Fabric",
+      "mcVersion": "26.2",
+      "loader": "Fabric",
+      "mrpack": "KClient-26.2-Fabric-1.0.0.mrpack",
+      "modsCount": 21,
+      "shadersCount": 3,
+      "mods": [
+        {
+          "slug": "fabric-api",
+          "name": "Fabric API",
+          "category": "Core",
+          "version": "0.161.2+26.2",
+          "filename": "fabric-api-0.161.2+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2%2B26.2.jar",
+          "sha1": "8f9e9b7263127296ff1c607b3944138599ce9919",
+          "size": 2574552,
+          "enabled": true
+        },
+        {
+          "slug": "fabric-language-kotlin",
+          "name": "Fabric Language Kotlin",
+          "category": "Core",
+          "version": "1.14.4+kotlin.2.5.0",
+          "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+          "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+          "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+          "size": 8344584,
+          "enabled": true
+        },
+        {
+          "slug": "cloth-config",
+          "name": "Cloth Config API",
+          "category": "Core",
+          "version": "26.2.171+fabric",
+          "filename": "cloth-config-26.2.171.jar",
+          "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/22sdCgYy/cloth-config-26.2.171.jar",
+          "sha1": "e9783ed95ab0b152b3aa3df8751c102e664f8573",
+          "size": 1136028,
+          "enabled": true
+        },
+        {
+          "slug": "yacl",
+          "name": "YetAnotherConfigLib",
+          "category": "Core",
+          "version": "3.9.12+26.2-fabric",
+          "filename": "yet_another_config_lib_v3-3.9.12+26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/xfGPVxlw/yet_another_config_lib_v3-3.9.12%2B26.2-fabric.jar",
+          "sha1": "d21c64810215fb90fc1c4bfadaff4dff9831a7c6",
+          "size": 1127050,
+          "enabled": true
+        },
+        {
+          "slug": "sodium",
+          "name": "Sodium",
+          "category": "Performance",
+          "version": "mc26.2-0.9.4-fabric",
+          "filename": "sodium-fabric-0.9.4+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4%2Bmc26.2.jar",
+          "sha1": "194d95478968b87588c45621b9c3ba4e8cadb40b",
+          "size": 1919209,
+          "enabled": true
+        },
+        {
+          "slug": "lithium",
+          "name": "Lithium",
+          "category": "Performance",
+          "version": "mc26.2-0.25.3-fabric",
+          "filename": "lithium-fabric-0.25.3+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3%2Bmc26.2.jar",
+          "sha1": "435ad0289209bb72195e7a423756a03f5dfa5a9a",
+          "size": 912850,
+          "enabled": true
+        },
+        {
+          "slug": "ferrite-core",
+          "name": "FerriteCore",
+          "category": "Performance",
+          "version": "9.0.0-fabric",
+          "filename": "ferritecore-9.0.0-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+          "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+          "size": 72677,
+          "enabled": true
+        },
+        {
+          "slug": "immediatelyfast",
+          "name": "ImmediatelyFast",
+          "category": "Performance",
+          "version": "1.16.6+26.2-fabric",
+          "filename": "ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/PzdmDwx6/ImmediatelyFast-Fabric-1.16.6%2B26.2.jar",
+          "sha1": "6b38eaad1e168843c278ced01b9b12ba60509dec",
+          "size": 108472,
+          "enabled": true
+        },
+        {
+          "slug": "entityculling",
+          "name": "Entity Culling",
+          "category": "Performance",
+          "version": "1.12.3",
+          "filename": "entityculling-fabric-1.12.3-mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/Ninn8CgH/entityculling-fabric-1.12.3-mc26.2.jar",
+          "sha1": "008e317e7bc5a022540b3bd99a51ed211c19c32f",
+          "size": 1525474,
+          "enabled": true
+        },
+        {
+          "slug": "iris",
+          "name": "Iris Shaders",
+          "category": "Visuals",
+          "version": "1.11.4+26.2-fabric",
+          "filename": "iris-fabric-1.11.4+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/gxZWWnKH/iris-fabric-1.11.4%2Bmc26.2.jar",
+          "sha1": "bd0b24731a94b8fe164531e6345718d30ab08ed2",
+          "size": 2821616,
+          "enabled": true
+        },
+        {
+          "slug": "lambdynamiclights",
+          "name": "LambDynamicLights",
+          "category": "Visuals",
+          "version": "4.12.5+26.2",
+          "filename": "lambdynamiclights-4.12.5+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/mE0BPty8/lambdynamiclights-4.12.5%2B26.2.jar",
+          "sha1": "b929671a2e64c0fe8c125b6186c9b2e8f34500e2",
+          "size": 1344549,
+          "enabled": true
+        },
+        {
+          "slug": "3dskinlayers",
+          "name": "3D Skin Layers",
+          "category": "Visuals",
+          "version": "1.12.0",
+          "filename": "skinlayers3d-fabric-1.12.0-mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/BbFGRqfa/skinlayers3d-fabric-1.12.0-mc26.2.jar",
+          "sha1": "5ac1c61b8c143b55010a86538582131a01d7c575",
+          "size": 1893026,
+          "enabled": true
+        },
+        {
+          "slug": "continuity",
+          "name": "Continuity",
+          "category": "Visuals",
+          "version": "3.0.1+26.2",
+          "filename": "continuity-3.0.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mgUN5Xz2/continuity-3.0.1%2B26.2.jar",
+          "sha1": "8fa8bc108e84158b0828a4aa59bf906d31676eec",
+          "size": 1040013,
+          "enabled": true
+        },
+        {
+          "slug": "modmenu",
+          "name": "Mod Menu",
+          "category": "HUD",
+          "version": "20.0.5",
+          "filename": "modmenu-20.0.5.jar",
+          "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar",
+          "sha1": "969992457c8ab4aeca8fa8a3bff5391c39cc277a",
+          "size": 858928,
+          "enabled": true
+        },
+        {
+          "slug": "zoomify",
+          "name": "Zoomify",
+          "category": "HUD",
+          "version": "2.17.2+mc26.2",
+          "filename": "zoomify-2.17.2+mc26.2-universal.jar",
+          "url": "https://cdn.modrinth.com/data/w7ThoJFB/versions/2G1MPaaj/zoomify-2.17.2%2Bmc26.2-universal.jar",
+          "sha1": "8e72f0b485593663dfdaddf1979121bf412b54a5",
+          "size": 580148,
+          "enabled": true
+        },
+        {
+          "slug": "appleskin",
+          "name": "AppleSkin",
+          "category": "HUD",
+          "version": "3.0.10+mc26.2",
+          "filename": "appleskin-fabric-mc26.2-3.0.10.jar",
+          "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uo5bAN1Y/appleskin-fabric-mc26.2-3.0.10.jar",
+          "sha1": "03a635bae2c5a5e66825a35ff130242752054b32",
+          "size": 181627,
+          "enabled": true
+        },
+        {
+          "slug": "betterf3",
+          "name": "BetterF3",
+          "category": "HUD",
+          "version": "19.0.1",
+          "filename": "BetterF3-19.0.1-Fabric-26.2.jar",
+          "url": "https://cdn.modrinth.com/data/8shC1gFX/versions/TVXtAI9s/BetterF3-19.0.1-Fabric-26.2.jar",
+          "sha1": "5e03d73e071df64c42653b63284029cf44a4bfef",
+          "size": 719166,
+          "enabled": true
+        },
+        {
+          "slug": "statuseffecttimer",
+          "name": "Status Effect Timer",
+          "category": "HUD",
+          "version": "2.0.0+26.2",
+          "filename": "statuseffecttimer-2.0.0+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/hflAhCeh/statuseffecttimer-2.0.0%2B26.2.jar",
+          "sha1": "b2eff1ac39628c52f793b092b387d85ad8e0d8e8",
+          "size": 14950,
+          "enabled": true
+        },
+        {
+          "slug": "mouse-tweaks",
+          "name": "Mouse Tweaks",
+          "category": "QoL",
+          "version": "26.2-2.31-fabric",
+          "filename": "MouseTweaks-fabric-mc26.2-2.31.jar",
+          "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/jOiTBIaB/MouseTweaks-fabric-mc26.2-2.31.jar",
+          "sha1": "ad5b7e4ad6dc734152d41f05902b65aedb448d64",
+          "size": 75872,
+          "enabled": true
+        },
+        {
+          "slug": "jade",
+          "name": "Jade",
+          "category": "QoL",
+          "version": "26.2.11+fabric",
+          "filename": "Jade-mc26.2-Fabric-26.2.11.jar",
+          "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/ue8CO97w/Jade-mc26.2-Fabric-26.2.11.jar",
+          "sha1": "101668371882c3413531025373f5d91b63e26dd0",
+          "size": 1043764,
+          "enabled": true
+        },
+        {
+          "slug": "shulkerboxtooltip",
+          "name": "Shulker Box Tooltip",
+          "category": "QoL",
+          "version": "5.4.3+26.2-fabric",
+          "filename": "shulkerboxtooltip-fabric-5.4.3+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/woHKruB1/shulkerboxtooltip-fabric-5.4.3%2B26.2.jar",
+          "sha1": "99162a39c96964c8693b48a68dbd81a449411276",
+          "size": 424763,
+          "enabled": true
+        }
+      ],
+      "shaders": [
+        {
+          "slug": "complementary-reimagined",
+          "name": "Complementary Reimagined",
+          "version": "r5.10.1",
+          "filename": "ComplementaryReimagined_r5.10.1.zip",
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+          "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+          "size": 567666
+        },
+        {
+          "slug": "bsl-shaders",
+          "name": "BSL Shaders",
+          "version": "10.1.10",
+          "filename": "BSL_v10.1.10.zip",
+          "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+          "sha1": "c9e4e5a1b3be923201347335a8e3fbd152b4147e",
+          "size": 1137708
+        },
+        {
+          "slug": "makeup-ultra-fast-shaders",
+          "name": "MakeUp - Ultra Fast",
+          "version": "9.6c",
+          "filename": "MakeUp-UltraFast-9.6c.zip",
+          "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/ymrhTBZ7/MakeUp-UltraFast-9.6c.zip",
+          "sha1": "57b04255bfc188959785c4404c95491aebb6d28d",
+          "size": 407003
+        }
+      ]
+    }
+  ]
+}
