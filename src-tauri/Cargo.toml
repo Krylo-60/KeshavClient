@@ -1,7 +1,7 @@
 [package]
-name = "k-client-launcher"
+name = "kushu-launcher"
 version = "0.1.0"
-description = "K Client — custom Minecraft launcher built with Rust + Tauri"
+description = "Kushu Launcher — custom Minecraft launcher built with Rust + Tauri"
 edition = "2021"
 
 [lib]
