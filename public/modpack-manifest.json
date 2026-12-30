@@ -1,5 +1,5 @@
 {
-  "brandName": "K Client",
+  "brandName": "Kushu Client",
   "packVersion": "1.0.0",
   "fabricLoader": "0.20.1",
   "profiles": [
@@ -8,7 +8,7 @@
       "name": "1.21.1 Fabric",
       "mcVersion": "1.21.1",
       "loader": "Fabric",
-      "mrpack": "KClient-1.21.1-Fabric-1.0.0.mrpack",
+      "mrpack": "KushuClient-1.21.1-Fabric-1.0.0.mrpack",
       "modsCount": 23,
       "shadersCount": 3,
       "mods": [
@@ -301,7 +301,7 @@
       "name": "1.21.11 Fabric",
       "mcVersion": "1.21.11",
       "loader": "Fabric",
-      "mrpack": "KClient-1.21.11-Fabric-1.0.0.mrpack",
+      "mrpack": "KushuClient-1.21.11-Fabric-1.0.0.mrpack",
       "modsCount": 21,
       "shadersCount": 3,
       "mods": [
@@ -572,7 +572,7 @@
       "name": "26.2 Fabric",
       "mcVersion": "26.2",
       "loader": "Fabric",
-      "mrpack": "KClient-26.2-Fabric-1.0.0.mrpack",
+      "mrpack": "KushuClient-26.2-Fabric-1.0.0.mrpack",
       "modsCount": 21,
       "shadersCount": 3,
       "mods": [
