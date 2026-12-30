@@ -1,4 +1,4 @@
-name: Build K Client Launcher
+name: Build Kushu Launcher
 
 on:
   push:
@@ -26,5 +26,5 @@ jobs:
       - name: Upload Windows exe artifact
         uses: actions/upload-artifact@v4
         with:
-          name: KClient-Windows-x64
-          path: src-tauri/target/release/k-client-launcher.exe
+          name: KushuLauncher-Windows-x64
+          path: src-tauri/target/release/kushu-launcher.exe
