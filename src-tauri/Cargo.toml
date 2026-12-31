@@ -5,7 +5,7 @@ description = "Kushu Launcher — custom Minecraft launcher built with Rust + Ta
 edition = "2021"
 
 [lib]
-name = "k_client_launcher_lib"
+name = "kushu_launcher_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]
