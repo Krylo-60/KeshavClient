@@ -1,6 +1,6 @@
 {
   "brandName": "Kushu Client",
-  "packVersion": "1.0.0",
+  "packVersion": "1.1.0",
   "fabricLoader": "0.20.1",
   "profiles": [
     {
@@ -8,8 +8,8 @@
       "name": "1.21.1 Fabric",
       "mcVersion": "1.21.1",
       "loader": "Fabric",
-      "mrpack": "KushuClient-1.21.1-Fabric-1.0.0.mrpack",
-      "modsCount": 23,
+      "mrpack": "KushuClient-1.21.1-Fabric-1.1.0.mrpack",
+      "modsCount": 43,
       "shadersCount": 3,
       "mods": [
         {
@@ -57,6 +57,39 @@
           "enabled": true
         },
         {
+          "slug": "architectury-api",
+          "name": "Architectury API",
+          "category": "Core",
+          "version": "13.0.12+fabric",
+          "filename": "architectury-13.0.12-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/WklfM1A0/architectury-13.0.12-fabric.jar",
+          "sha1": "40207f77dcce4b19e64d2ad8ec53ecdf53147278",
+          "size": 600949,
+          "enabled": true
+        },
+        {
+          "slug": "searchables",
+          "name": "Searchables",
+          "category": "Core",
+          "version": "1.0.2",
+          "filename": "Searchables-fabric-1.21.1-1.0.2.jar",
+          "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar",
+          "sha1": "2777db0b967e80e0659053154f32f14a0e99a7a7",
+          "size": 79531,
+          "enabled": true
+        },
+        {
+          "slug": "ukulib",
+          "name": "ukulib",
+          "category": "Core",
+          "version": "1.4.1+1.21",
+          "filename": "ukulib-1.4.1+1.21.jar",
+          "url": "https://cdn.modrinth.com/data/Y8uFrUil/versions/WIHBQHSG/ukulib-1.4.1%2B1.21.jar",
+          "sha1": "069701cb77c775ae2bfa9d59e4b9a18eafbb602d",
+          "size": 309756,
+          "enabled": true
+        },
+        {
           "slug": "sodium",
           "name": "Sodium",
           "category": "Performance",
@@ -65,6 +98,17 @@
           "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
           "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
           "size": 1578370,
+          "enabled": true
+        },
+        {
+          "slug": "sodium-extra",
+          "name": "Sodium Extra",
+          "category": "Performance",
+          "version": "mc1.21.1-0.9.7+fabric",
+          "filename": "sodium-extra-fabric-0.9.7+mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/UsLjElKS/sodium-extra-fabric-0.9.7%2Bmc1.21.1.jar",
+          "sha1": "9d0cc39450b436230f7902619273111734ec27cb",
+          "size": 492969,
           "enabled": true
         },
         {
@@ -123,6 +167,39 @@
           "enabled": true
         },
         {
+          "slug": "scalablelux",
+          "name": "ScalableLux",
+          "category": "Performance",
+          "version": "0.1.0.1+fabric.d0d58ab",
+          "filename": "ScalableLux-0.1.0.1+fabric.d0d58ab-all.jar",
+          "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Yx1tgJMI/ScalableLux-0.1.0.1%2Bfabric.d0d58ab-all.jar",
+          "sha1": "2ce889d9b1b210eef005ea03c3bbb39289c26e3f",
+          "size": 177266,
+          "enabled": true
+        },
+        {
+          "slug": "debugify",
+          "name": "Debugify",
+          "category": "Performance",
+          "version": "1.21.1+1.1",
+          "filename": "Debugify-1.21.1+1.1.jar",
+          "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/pyIdu3f1/Debugify-1.21.1%2B1.1.jar",
+          "sha1": "3388ba4c0f973f0a73a68a42048fe902bb2b14ea",
+          "size": 289699,
+          "enabled": true
+        },
+        {
+          "slug": "language-reload",
+          "name": "Language Reload",
+          "category": "Performance",
+          "version": "1.7.6+1.21.1",
+          "filename": "language-reload-1.7.6+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/lLMGPiZe/language-reload-1.7.6%2B1.21.1.jar",
+          "sha1": "95c1266f43e330d4848dcf2e11a6be98a8990ce5",
+          "size": 75091,
+          "enabled": true
+        },
+        {
           "slug": "iris",
           "name": "Iris Shaders",
           "category": "Visuals",
@@ -156,6 +233,17 @@
           "enabled": true
         },
         {
+          "slug": "wavey-capes",
+          "name": "Wavey Capes",
+          "category": "Visuals",
+          "version": "1.11.4",
+          "filename": "waveycapes-fabric-1.11.4-mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/lun81u7v/waveycapes-fabric-1.11.4-mc1.21.1.jar",
+          "sha1": "ecbeebc75d513e301790750e78657c61778630be",
+          "size": 1783723,
+          "enabled": true
+        },
+        {
           "slug": "continuity",
           "name": "Continuity",
           "category": "Visuals",
@@ -164,6 +252,105 @@
           "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
           "sha1": "c7f09b53512604c2ba6803b1247bc70e4d0f8f8c",
           "size": 1014044,
+          "enabled": true
+        },
+        {
+          "slug": "lambdabettergrass",
+          "name": "LambdaBetterGrass",
+          "category": "Visuals",
+          "version": "2.0.4+1.21.1",
+          "filename": "lambdabettergrass-2.0.4+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/2Uev7LdA/versions/WdPLwaZg/lambdabettergrass-2.0.4%2B1.21.1.jar",
+          "sha1": "5079377a1d281146da8b4c6403f24b7048485617",
+          "size": 1612947,
+          "enabled": true
+        },
+        {
+          "slug": "entity-model-features",
+          "name": "Entity Model Features",
+          "category": "Visuals",
+          "version": "3.3.17-fabric-1.21",
+          "filename": "entity_model_features-3.3.17-1.21-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/VE3yM5zj/entity_model_features-3.3.17-1.21-fabric.jar",
+          "sha1": "a4625827b49ab6c8f5058872cb97f69eb7620c83",
+          "size": 676268,
+          "enabled": true
+        },
+        {
+          "slug": "entitytexturefeatures",
+          "name": "Entity Texture Features",
+          "category": "Visuals",
+          "version": "7.2.11-fabric-1.21",
+          "filename": "entity_texture_features-7.2.11-1.21-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/O5yHc5yn/entity_texture_features-7.2.11-1.21-fabric.jar",
+          "sha1": "2b66b6b02b3122118ec72d0023633b6c41f3e24e",
+          "size": 830397,
+          "enabled": true
+        },
+        {
+          "slug": "skyboxify",
+          "name": "Skyboxify",
+          "category": "Visuals",
+          "version": "1.4",
+          "filename": "optiboxes-1.4+mc1.21.1-9eba186.jar",
+          "url": "https://cdn.modrinth.com/data/DWuwk8aA/versions/ipMSJF5L/optiboxes-1.4%2Bmc1.21.1-9eba186.jar",
+          "sha1": "f45cd6c44b50f752c113348c12aa9e42405d6c63",
+          "size": 452399,
+          "enabled": true
+        },
+        {
+          "slug": "blur-plus",
+          "name": "Blur+",
+          "category": "Visuals",
+          "version": "6.4.1+1.21.1-fabric",
+          "filename": "blur-fabric-6.4.1+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/taOcLRVr/blur-fabric-6.4.1%2B1.21.1.jar",
+          "sha1": "f23a033191ade9179f77ce3c1364acec6bc32825",
+          "size": 214396,
+          "enabled": true
+        },
+        {
+          "slug": "freelook",
+          "name": "Freelook (Alt 360\u00b0)",
+          "category": "PvP",
+          "version": "1.2.2",
+          "filename": "freelook-1.2.2.jar",
+          "url": "https://cdn.modrinth.com/data/g4pR0Fmy/versions/6qqXiKkG/freelook-1.2.2.jar",
+          "sha1": "ef4b2b0f77d50f3a892e0cdd4053030e174228a2",
+          "size": 36739,
+          "enabled": true
+        },
+        {
+          "slug": "ukus-armor-hud",
+          "name": "uku's Armor HUD",
+          "category": "HUD",
+          "version": "0.5.1+mc1.21",
+          "filename": "ukus-armor-hud-0.5.1+mc1.21.jar",
+          "url": "https://cdn.modrinth.com/data/wF189hn9/versions/KvfhcyfG/ukus-armor-hud-0.5.1%2Bmc1.21.jar",
+          "sha1": "2a0c0af49229239403058104010cac5675458658",
+          "size": 31182,
+          "enabled": true
+        },
+        {
+          "slug": "status-effect-bars",
+          "name": "Status Effect Bars",
+          "category": "HUD",
+          "version": "1.0.6",
+          "filename": "status-effect-bars-1.0.6.jar",
+          "url": "https://cdn.modrinth.com/data/x02cBj9Y/versions/ramqgou6/status-effect-bars-1.0.6.jar",
+          "sha1": "c44856cace7ab4ccf37ede190ab1275dd1920af6",
+          "size": 42373,
+          "enabled": true
+        },
+        {
+          "slug": "statuseffecttimer",
+          "name": "Status Effect Timer",
+          "category": "HUD",
+          "version": "2.0.0+1.21",
+          "filename": "statuseffecttimer-2.0.0+1.21.jar",
+          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/dcLJGbbM/statuseffecttimer-2.0.0%2B1.21.jar",
+          "sha1": "ea27acdd8d49f0881a7df1e61c95b768eb210ac6",
+          "size": 15657,
           "enabled": true
         },
         {
@@ -211,14 +398,14 @@
           "enabled": true
         },
         {
-          "slug": "statuseffecttimer",
-          "name": "Status Effect Timer",
-          "category": "HUD",
-          "version": "2.0.0+1.21",
-          "filename": "statuseffecttimer-2.0.0+1.21.jar",
-          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/dcLJGbbM/statuseffecttimer-2.0.0%2B1.21.jar",
-          "sha1": "ea27acdd8d49f0881a7df1e61c95b768eb210ac6",
-          "size": 15657,
+          "slug": "controlling",
+          "name": "Controlling",
+          "category": "QoL",
+          "version": "19.0.7",
+          "filename": "Controlling-fabric-1.21.1-19.0.7.jar",
+          "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar",
+          "sha1": "6026fe05c3d550bd21e3e7e3a298942bf9bb2fb1",
+          "size": 83680,
           "enabled": true
         },
         {
@@ -252,6 +439,39 @@
           "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/NSrItCES/shulkerboxtooltip-fabric-5.1.9%2B1.21.1.jar",
           "sha1": "3f119c2fe561235f5af384fba4dd7a4b6f1617c2",
           "size": 379091,
+          "enabled": true
+        },
+        {
+          "slug": "tooltip-scroll",
+          "name": "Tooltip Scroll",
+          "category": "QoL",
+          "version": "1.5.1+1.21.1",
+          "filename": "tooltip-scroll-1.5.1+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/wySVd6d8/versions/xIlfYF85/tooltip-scroll-1.5.1%2B1.21.1.jar",
+          "sha1": "7933cefe9c2f1a45dbfcb2f650e7cb33c4dc5a47",
+          "size": 81660,
+          "enabled": true
+        },
+        {
+          "slug": "resourcify",
+          "name": "Resourcify",
+          "category": "QoL",
+          "version": "1.8.10",
+          "filename": "Resourcify (1.21.1-fabric)-1.8.10.jar",
+          "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/phJemNbB/Resourcify%20%281.21.1-fabric%29-1.8.10.jar",
+          "sha1": "86d97e674a57ff93c18ea9d8846edb7032bdd872",
+          "size": 2980900,
+          "enabled": true
+        },
+        {
+          "slug": "simple-voice-chat",
+          "name": "Simple Voice Chat",
+          "category": "Social",
+          "version": "fabric-1.21.1-2.6.22",
+          "filename": "voicechat-fabric-1.21.1-2.6.22.jar",
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+          "sha1": "2b3f229ed746955b756807a92e09e9a32d636776",
+          "size": 5369475,
           "enabled": true
         },
         {
@@ -301,8 +521,8 @@
       "name": "1.21.11 Fabric",
       "mcVersion": "1.21.11",
       "loader": "Fabric",
-      "mrpack": "KushuClient-1.21.11-Fabric-1.0.0.mrpack",
-      "modsCount": 21,
+      "mrpack": "KushuClient-1.21.11-Fabric-1.1.0.mrpack",
+      "modsCount": 41,
       "shadersCount": 3,
       "mods": [
         {
@@ -350,6 +570,39 @@
           "enabled": true
         },
         {
+          "slug": "architectury-api",
+          "name": "Architectury API",
+          "category": "Core",
+          "version": "19.0.1+fabric",
+          "filename": "architectury-19.0.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/uNdfrcQ8/architectury-19.0.1-fabric.jar",
+          "sha1": "2d40563f7e36f7a03f094031aeaacb175117928e",
+          "size": 568474,
+          "enabled": true
+        },
+        {
+          "slug": "searchables",
+          "name": "Searchables",
+          "category": "Core",
+          "version": "1.0.4",
+          "filename": "Searchables-fabric-1.21.11-1.0.4.jar",
+          "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/8t7XWQgt/Searchables-fabric-1.21.11-1.0.4.jar",
+          "sha1": "32d0edf6f65aa9d7b33312a14cd5125aad189850",
+          "size": 79919,
+          "enabled": true
+        },
+        {
+          "slug": "ukulib",
+          "name": "ukulib",
+          "category": "Core",
+          "version": "1.10.2+1.21.11",
+          "filename": "ukulib-1.10.2+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/Y8uFrUil/versions/t9ZJ7RPT/ukulib-1.10.2%2B1.21.11.jar",
+          "sha1": "8dfeaf1cacb1dce35c06489d99f193e538a3827f",
+          "size": 464276,
+          "enabled": true
+        },
+        {
           "slug": "sodium",
           "name": "Sodium",
           "category": "Performance",
@@ -358,6 +611,17 @@
           "url": "https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar",
           "sha1": "16491ddd2d516aef2d1c59a018630883911e3ff4",
           "size": 1915377,
+          "enabled": true
+        },
+        {
+          "slug": "sodium-extra",
+          "name": "Sodium Extra",
+          "category": "Performance",
+          "version": "mc1.21.11-0.9.6+fabric",
+          "filename": "sodium-extra-fabric-0.9.6+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/FHJKuXxl/sodium-extra-fabric-0.9.6%2Bmc1.21.11.jar",
+          "sha1": "10b81b211dd6ffb2b955797e68ef486c7a356254",
+          "size": 487570,
           "enabled": true
         },
         {
@@ -405,6 +669,39 @@
           "enabled": true
         },
         {
+          "slug": "scalablelux",
+          "name": "ScalableLux",
+          "category": "Performance",
+          "version": "0.1.6+fabric.c25518a",
+          "filename": "ScalableLux-0.1.6+fabric.c25518a-all.jar",
+          "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/PV9KcrYQ/ScalableLux-0.1.6%2Bfabric.c25518a-all.jar",
+          "sha1": "9df93ab6442fa374c17fab6b5181fe2c215d9d5b",
+          "size": 182846,
+          "enabled": true
+        },
+        {
+          "slug": "debugify",
+          "name": "Debugify",
+          "category": "Performance",
+          "version": "1.21.11+1.2",
+          "filename": "debugify-1.21.11+1.2.jar",
+          "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/eY6cliLn/debugify-1.21.11%2B1.2.jar",
+          "sha1": "996ddc157481f3350310fde42da3fb89bab067bc",
+          "size": 379984,
+          "enabled": true
+        },
+        {
+          "slug": "language-reload",
+          "name": "Language Reload",
+          "category": "Performance",
+          "version": "1.7.7+1.21.11",
+          "filename": "language-reload-1.7.7+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/rJRsdV10/language-reload-1.7.7%2B1.21.11.jar",
+          "sha1": "eb4bca721845c31d76e5105f3161ccad2d7ec57e",
+          "size": 77177,
+          "enabled": true
+        },
+        {
           "slug": "iris",
           "name": "Iris Shaders",
           "category": "Visuals",
@@ -438,6 +735,17 @@
           "enabled": true
         },
         {
+          "slug": "wavey-capes",
+          "name": "Wavey Capes",
+          "category": "Visuals",
+          "version": "1.11.4",
+          "filename": "waveycapes-fabric-1.11.4-mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/qCkR6Slj/waveycapes-fabric-1.11.4-mc1.21.11.jar",
+          "sha1": "34c43e69a40f76ffb09ab412f15a892ba394ccae",
+          "size": 1789075,
+          "enabled": true
+        },
+        {
           "slug": "continuity",
           "name": "Continuity",
           "category": "Visuals",
@@ -446,6 +754,105 @@
           "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mX1iknM1/continuity-3.0.1-beta.1%2B1.21.11.jar",
           "sha1": "51d34c3f2035db0c7fca321b2d94f01b5167707c",
           "size": 997125,
+          "enabled": true
+        },
+        {
+          "slug": "lambdabettergrass",
+          "name": "LambdaBetterGrass",
+          "category": "Visuals",
+          "version": "2.6.0+1.21.11",
+          "filename": "lambdabettergrass-2.6.0+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/2Uev7LdA/versions/BqLhPJRI/lambdabettergrass-2.6.0%2B1.21.11.jar",
+          "sha1": "b8b59686103f119cab39f18abecf6cda2f2c1f73",
+          "size": 1756924,
+          "enabled": true
+        },
+        {
+          "slug": "entity-model-features",
+          "name": "Entity Model Features",
+          "category": "Visuals",
+          "version": "3.3.17-fabric-1.21.11",
+          "filename": "entity_model_features-3.3.17-1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/jf3O5VUC/entity_model_features-3.3.17-1.21.11-fabric.jar",
+          "sha1": "8dc6e2c27a4c3266bceb4a6a778e124aa9398851",
+          "size": 695174,
+          "enabled": true
+        },
+        {
+          "slug": "entitytexturefeatures",
+          "name": "Entity Texture Features",
+          "category": "Visuals",
+          "version": "7.2.11-fabric-1.21.11",
+          "filename": "entity_texture_features-7.2.11-1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/DnMtulv7/entity_texture_features-7.2.11-1.21.11-fabric.jar",
+          "sha1": "ba7af2de4ad7655f599068f58b64f982c8913642",
+          "size": 837382,
+          "enabled": true
+        },
+        {
+          "slug": "skyboxify",
+          "name": "Skyboxify",
+          "category": "Visuals",
+          "version": "3.6.1",
+          "filename": "skyboxify-3.6.1+1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/DWuwk8aA/versions/LaRttsbJ/skyboxify-3.6.1%2B1.21.11-fabric.jar",
+          "sha1": "141dc2b4b4add24676b107dd2b456d3740db47f2",
+          "size": 303694,
+          "enabled": true
+        },
+        {
+          "slug": "blur-plus",
+          "name": "Blur+",
+          "category": "Visuals",
+          "version": "6.4.1+1.21.11-fabric",
+          "filename": "blur-fabric-6.4.1+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/WVF0wjD6/blur-fabric-6.4.1%2B1.21.11.jar",
+          "sha1": "bd9a2c78717b36066c9b38917950a0eb52c4e6ec",
+          "size": 217042,
+          "enabled": true
+        },
+        {
+          "slug": "freelook",
+          "name": "Freelook (Alt 360\u00b0)",
+          "category": "PvP",
+          "version": "1.2.8",
+          "filename": "freelook-1.2.8.jar",
+          "url": "https://cdn.modrinth.com/data/g4pR0Fmy/versions/elzgeThs/freelook-1.2.8.jar",
+          "sha1": "5f2352446c497c371834fdbea8f39d8dff229625",
+          "size": 40926,
+          "enabled": true
+        },
+        {
+          "slug": "ukus-armor-hud",
+          "name": "uku's Armor HUD",
+          "category": "HUD",
+          "version": "0.10.2+mc1.21.11",
+          "filename": "ukus-armor-hud-0.10.2+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/wF189hn9/versions/ZDZWmIsH/ukus-armor-hud-0.10.2%2Bmc1.21.11.jar",
+          "sha1": "e11951aab0ff32626feb48045da0574260784543",
+          "size": 47958,
+          "enabled": true
+        },
+        {
+          "slug": "status-effect-bars",
+          "name": "Status Effect Bars",
+          "category": "HUD",
+          "version": "1.0.10",
+          "filename": "status-effect-bars-1.0.10.jar",
+          "url": "https://cdn.modrinth.com/data/x02cBj9Y/versions/iY0FQLmu/status-effect-bars-1.0.10.jar",
+          "sha1": "0cd06e44bff08c9a05f7d96249b267fc77c56cc8",
+          "size": 47761,
+          "enabled": true
+        },
+        {
+          "slug": "statuseffecttimer",
+          "name": "Status Effect Timer",
+          "category": "HUD",
+          "version": "2.0.0+1.21.6",
+          "filename": "statuseffecttimer-2.0.0+1.21.6.jar",
+          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/bARFUUiZ/statuseffecttimer-2.0.0%2B1.21.6.jar",
+          "sha1": "a7eca0f6869c0b86f50a4088ab359afbce2411eb",
+          "size": 15449,
           "enabled": true
         },
         {
@@ -493,14 +900,14 @@
           "enabled": true
         },
         {
-          "slug": "statuseffecttimer",
-          "name": "Status Effect Timer",
-          "category": "HUD",
-          "version": "2.0.0+1.21.6",
-          "filename": "statuseffecttimer-2.0.0+1.21.6.jar",
-          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/bARFUUiZ/statuseffecttimer-2.0.0%2B1.21.6.jar",
-          "sha1": "a7eca0f6869c0b86f50a4088ab359afbce2411eb",
-          "size": 15449,
+          "slug": "controlling",
+          "name": "Controlling",
+          "category": "QoL",
+          "version": "29.0.1",
+          "filename": "Controlling-fabric-1.21.11-29.0.1.jar",
+          "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/A6W4m3vi/Controlling-fabric-1.21.11-29.0.1.jar",
+          "sha1": "afbbbb9248d9afe6224886c62ee1b35732f056f3",
+          "size": 83259,
           "enabled": true
         },
         {
@@ -534,6 +941,39 @@
           "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/rZovgkWT/shulkerboxtooltip-fabric-5.2.16%2B1.21.11.jar",
           "sha1": "3f889de77a0aec69ffcfd28bf6fb2c077443788a",
           "size": 389259,
+          "enabled": true
+        },
+        {
+          "slug": "tooltip-scroll",
+          "name": "Tooltip Scroll",
+          "category": "QoL",
+          "version": "1.5.1+1.21.10",
+          "filename": "tooltip-scroll-1.5.1+1.21.10.jar",
+          "url": "https://cdn.modrinth.com/data/wySVd6d8/versions/gBczTI9h/tooltip-scroll-1.5.1%2B1.21.10.jar",
+          "sha1": "cf4adde9c92d15f1817ee6126ee794633ea1ca9e",
+          "size": 83107,
+          "enabled": true
+        },
+        {
+          "slug": "resourcify",
+          "name": "Resourcify",
+          "category": "QoL",
+          "version": "1.8.10",
+          "filename": "Resourcify (1.21.11-fabric)-1.8.10.jar",
+          "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/aSAk4Nks/Resourcify%20%281.21.11-fabric%29-1.8.10.jar",
+          "sha1": "353c94669e34aaf7c1910de9ae99e9db508dec2d",
+          "size": 3002332,
+          "enabled": true
+        },
+        {
+          "slug": "simple-voice-chat",
+          "name": "Simple Voice Chat",
+          "category": "Social",
+          "version": "fabric-1.21.11-2.6.22",
+          "filename": "voicechat-fabric-1.21.11-2.6.22.jar",
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/CN53keBo/voicechat-fabric-1.21.11-2.6.22.jar",
+          "sha1": "d607bc579bb5e0488a539ed87e62e91f10d38376",
+          "size": 5591115,
           "enabled": true
         }
       ],
@@ -572,8 +1012,8 @@
       "name": "26.2 Fabric",
       "mcVersion": "26.2",
       "loader": "Fabric",
-      "mrpack": "KushuClient-26.2-Fabric-1.0.0.mrpack",
-      "modsCount": 21,
+      "mrpack": "KushuClient-26.2-Fabric-1.1.0.mrpack",
+      "modsCount": 41,
       "shadersCount": 3,
       "mods": [
         {
@@ -621,6 +1061,39 @@
           "enabled": true
         },
         {
+          "slug": "architectury-api",
+          "name": "Architectury API",
+          "category": "Core",
+          "version": "21.2.16+fabric",
+          "filename": "architectury-fabric-21.2.16.jar",
+          "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/18DoQW5j/architectury-fabric-21.2.16.jar",
+          "sha1": "c62bc385c6e19f0ab986a8227db3f18840dd9c9d",
+          "size": 654774,
+          "enabled": true
+        },
+        {
+          "slug": "searchables",
+          "name": "Searchables",
+          "category": "Core",
+          "version": "1.0.1",
+          "filename": "Searchables-fabric-26.2-1.0.1.jar",
+          "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/bvFby61J/Searchables-fabric-26.2-1.0.1.jar",
+          "sha1": "73c1917f4ff056254c95f50a5acb18d16384139a",
+          "size": 78982,
+          "enabled": true
+        },
+        {
+          "slug": "ukulib",
+          "name": "ukulib",
+          "category": "Core",
+          "version": "2.1.1+26.2-fabric",
+          "filename": "ukulib-fabric-2.1.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/Y8uFrUil/versions/olOAyH3N/ukulib-fabric-2.1.1%2B26.2.jar",
+          "sha1": "9ee183b0ed4ef105691ecfe99a00588acc3c086b",
+          "size": 456607,
+          "enabled": true
+        },
+        {
           "slug": "sodium",
           "name": "Sodium",
           "category": "Performance",
@@ -629,6 +1102,17 @@
           "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4%2Bmc26.2.jar",
           "sha1": "194d95478968b87588c45621b9c3ba4e8cadb40b",
           "size": 1919209,
+          "enabled": true
+        },
+        {
+          "slug": "sodium-extra",
+          "name": "Sodium Extra",
+          "category": "Performance",
+          "version": "mc26.2-0.9.6+fabric",
+          "filename": "sodium-extra-fabric-0.9.6+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/JLwO95QA/sodium-extra-fabric-0.9.6%2Bmc26.2.jar",
+          "sha1": "b5eaa6f0007473c9fee1c6fad00f7056aed76e98",
+          "size": 502171,
           "enabled": true
         },
         {
@@ -676,6 +1160,39 @@
           "enabled": true
         },
         {
+          "slug": "scalablelux",
+          "name": "ScalableLux",
+          "category": "Performance",
+          "version": "0.2.1+fabric.2b08348",
+          "filename": "ScalableLux-0.2.1+fabric.2b08348-all.jar",
+          "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/FuGn0NlI/ScalableLux-0.2.1%2Bfabric.2b08348-all.jar",
+          "sha1": "4f04d101866a35a50c713efec7181a33f9f657e2",
+          "size": 183405,
+          "enabled": true
+        },
+        {
+          "slug": "debugify",
+          "name": "Debugify",
+          "category": "Performance",
+          "version": "26.2.0.1",
+          "filename": "debugify-26.2.0.1.jar",
+          "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/p9lCmVmH/debugify-26.2.0.1.jar",
+          "sha1": "6c21e7639c4f6c1a9587dd82f31ff2811289ef87",
+          "size": 371602,
+          "enabled": true
+        },
+        {
+          "slug": "language-reload",
+          "name": "Language Reload",
+          "category": "Performance",
+          "version": "1.7.8+26.2",
+          "filename": "language-reload-1.7.8+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/doGx6rSt/language-reload-1.7.8%2B26.2.jar",
+          "sha1": "3d5a85a0804aef395d3dffb0ee69acf634f4464c",
+          "size": 79500,
+          "enabled": true
+        },
+        {
           "slug": "iris",
           "name": "Iris Shaders",
           "category": "Visuals",
@@ -709,6 +1226,17 @@
           "enabled": true
         },
         {
+          "slug": "wavey-capes",
+          "name": "Wavey Capes",
+          "category": "Visuals",
+          "version": "1.11.4",
+          "filename": "waveycapes-fabric-1.11.4-mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/VjNU7xPl/waveycapes-fabric-1.11.4-mc26.2.jar",
+          "sha1": "45bfced37562e4e57d4729360537d3a9698f5079",
+          "size": 1765384,
+          "enabled": true
+        },
+        {
           "slug": "continuity",
           "name": "Continuity",
           "category": "Visuals",
@@ -717,6 +1245,105 @@
           "url": "https://cdn.modrinth.com/data/1IjD5062/versions/mgUN5Xz2/continuity-3.0.1%2B26.2.jar",
           "sha1": "8fa8bc108e84158b0828a4aa59bf906d31676eec",
           "size": 1040013,
+          "enabled": true
+        },
+        {
+          "slug": "lambdabettergrass",
+          "name": "LambdaBetterGrass",
+          "category": "Visuals",
+          "version": "2.8.1+26.2",
+          "filename": "lambdabettergrass-2.8.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/2Uev7LdA/versions/4z8ZHuGj/lambdabettergrass-2.8.1%2B26.2.jar",
+          "sha1": "09e0f8088f4cb22ebfab84ba0da261ae87658fdf",
+          "size": 1753647,
+          "enabled": true
+        },
+        {
+          "slug": "entity-model-features",
+          "name": "Entity Model Features",
+          "category": "Visuals",
+          "version": "3.3.17-fabric-26.2",
+          "filename": "entity_model_features-3.3.17-26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/FYTQC7OW/entity_model_features-3.3.17-26.2-fabric.jar",
+          "sha1": "10c7c8800577e2478be708fb19e624369a183f7f",
+          "size": 689620,
+          "enabled": true
+        },
+        {
+          "slug": "entitytexturefeatures",
+          "name": "Entity Texture Features",
+          "category": "Visuals",
+          "version": "7.2.11-fabric-26.2",
+          "filename": "entity_texture_features-7.2.11-26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/CxBQGKxA/entity_texture_features-7.2.11-26.2-fabric.jar",
+          "sha1": "28a1e7df69c9ac2f42b221187f6ba674825a47ff",
+          "size": 830470,
+          "enabled": true
+        },
+        {
+          "slug": "skyboxify",
+          "name": "Skyboxify",
+          "category": "Visuals",
+          "version": "3.6.1",
+          "filename": "skyboxify-3.6.1+26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/DWuwk8aA/versions/XShh2fPO/skyboxify-3.6.1%2B26.2-fabric.jar",
+          "sha1": "1badb3933ac73f5bacad717406b91e3efdbd7ae5",
+          "size": 303629,
+          "enabled": true
+        },
+        {
+          "slug": "blur-plus",
+          "name": "Blur+",
+          "category": "Visuals",
+          "version": "6.4.1+26.2-fabric",
+          "filename": "blur-fabric-6.4.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/2Mub2u7o/blur-fabric-6.4.1%2B26.2.jar",
+          "sha1": "ca529ae56554c7731f8a9b6ae69923b195147045",
+          "size": 217677,
+          "enabled": true
+        },
+        {
+          "slug": "freelook",
+          "name": "Freelook (Alt 360\u00b0)",
+          "category": "PvP",
+          "version": "1.4.3",
+          "filename": "freelook-1.4.3.jar",
+          "url": "https://cdn.modrinth.com/data/g4pR0Fmy/versions/9GlGVJQl/freelook-1.4.3.jar",
+          "sha1": "c759ac09ef059240e873636a2e8dc0c9d5129759",
+          "size": 43764,
+          "enabled": true
+        },
+        {
+          "slug": "ukus-armor-hud",
+          "name": "uku's Armor HUD",
+          "category": "HUD",
+          "version": "0.12.0+mc26.2-fabric",
+          "filename": "ukus-armor-hud-fabric-0.12.0+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/wF189hn9/versions/K6G1JNFw/ukus-armor-hud-fabric-0.12.0%2Bmc26.2.jar",
+          "sha1": "73e2e9a61258f55d03107cffd5531d397fd86b24",
+          "size": 49661,
+          "enabled": true
+        },
+        {
+          "slug": "status-effect-bars",
+          "name": "Status Effect Bars",
+          "category": "HUD",
+          "version": "1.0.12",
+          "filename": "status-effect-bars-1.0.12.jar",
+          "url": "https://cdn.modrinth.com/data/x02cBj9Y/versions/aAXJqboy/status-effect-bars-1.0.12.jar",
+          "sha1": "f29719c3101ebe009dae76bca5215cf7482f8b9c",
+          "size": 44942,
+          "enabled": true
+        },
+        {
+          "slug": "statuseffecttimer",
+          "name": "Status Effect Timer",
+          "category": "HUD",
+          "version": "2.0.0+26.2",
+          "filename": "statuseffecttimer-2.0.0+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/hflAhCeh/statuseffecttimer-2.0.0%2B26.2.jar",
+          "sha1": "b2eff1ac39628c52f793b092b387d85ad8e0d8e8",
+          "size": 14950,
           "enabled": true
         },
         {
@@ -764,14 +1391,14 @@
           "enabled": true
         },
         {
-          "slug": "statuseffecttimer",
-          "name": "Status Effect Timer",
-          "category": "HUD",
-          "version": "2.0.0+26.2",
-          "filename": "statuseffecttimer-2.0.0+26.2.jar",
-          "url": "https://cdn.modrinth.com/data/T9FDHbY5/versions/hflAhCeh/statuseffecttimer-2.0.0%2B26.2.jar",
-          "sha1": "b2eff1ac39628c52f793b092b387d85ad8e0d8e8",
-          "size": 14950,
+          "slug": "controlling",
+          "name": "Controlling",
+          "category": "QoL",
+          "version": "26.2.4",
+          "filename": "Controlling-fabric-26.2-26.2.4.jar",
+          "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/sZHXONgm/Controlling-fabric-26.2-26.2.4.jar",
+          "sha1": "fb95a0c2ef8aad5c5f846aabfca11d86fa4d527f",
+          "size": 86209,
           "enabled": true
         },
         {
@@ -805,6 +1432,39 @@
           "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/woHKruB1/shulkerboxtooltip-fabric-5.4.3%2B26.2.jar",
           "sha1": "99162a39c96964c8693b48a68dbd81a449411276",
           "size": 424763,
+          "enabled": true
+        },
+        {
+          "slug": "tooltip-scroll",
+          "name": "Tooltip Scroll",
+          "category": "QoL",
+          "version": "1.5.1+26.2",
+          "filename": "tooltip-scroll-1.5.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/wySVd6d8/versions/71h0RzwD/tooltip-scroll-1.5.1%2B26.2.jar",
+          "sha1": "90a85fd65fac2157f62745e5891f548d62809099",
+          "size": 89530,
+          "enabled": true
+        },
+        {
+          "slug": "resourcify",
+          "name": "Resourcify",
+          "category": "QoL",
+          "version": "1.8.10",
+          "filename": "Resourcify (26.2-fabric)-1.8.10.jar",
+          "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/HLq0upBH/Resourcify%20%2826.2-fabric%29-1.8.10.jar",
+          "sha1": "0414b8eb681e341c0b0cad78828f198899a53c68",
+          "size": 2904323,
+          "enabled": true
+        },
+        {
+          "slug": "simple-voice-chat",
+          "name": "Simple Voice Chat",
+          "category": "Social",
+          "version": "fabric-2.6.22+26.2",
+          "filename": "voicechat-fabric-2.6.22+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/DKSq5wO6/voicechat-fabric-2.6.22%2B26.2.jar",
+          "sha1": "f36fca7d4d091421e55f2a22d4e3cd0f462082b9",
+          "size": 5576838,
           "enabled": true
         }
       ],
