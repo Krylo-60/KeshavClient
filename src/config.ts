@@ -1,7 +1,7 @@
 // Plug in your Azure App Registration Client ID here once approved.
 // Never put a client secret in a desktop launcher!
 export const CLIENT_CONFIG = {
-  brandName: 'Kushu Client',
+  brandName: 'Keshav Client',
   tagline: 'Next-gen Minecraft performance & cosmetics launcher',
   version: '0.1.0-alpha',
   azureClientId: '', // e.g. 'xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx'
