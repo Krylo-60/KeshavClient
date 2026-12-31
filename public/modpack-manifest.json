@@ -1,6 +1,6 @@
 {
   "brandName": "Kushu Client",
-  "packVersion": "1.1.0",
+  "packVersion": "1.2.0",
   "fabricLoader": "0.20.1",
   "profiles": [
     {
@@ -8,8 +8,8 @@
       "name": "1.21.1 Fabric",
       "mcVersion": "1.21.1",
       "loader": "Fabric",
-      "mrpack": "KushuClient-1.21.1-Fabric-1.1.0.mrpack",
-      "modsCount": 43,
+      "mrpack": "KushuClient-1.21.1-Fabric-1.2.0.mrpack",
+      "modsCount": 62,
       "shadersCount": 3,
       "mods": [
         {
@@ -90,6 +90,39 @@
           "enabled": true
         },
         {
+          "slug": "midnightlib",
+          "name": "MidnightLib",
+          "category": "Core",
+          "version": "1.10.1+1.21.1-fabric",
+          "filename": "midnightlib-fabric-1.10.1+1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/codAaoxh/versions/JMnltNRl/midnightlib-fabric-1.10.1%2B1.21.1.jar",
+          "sha1": "8764f881e06048b6d7144cc771500d174ce3e071",
+          "size": 64742,
+          "enabled": true
+        },
+        {
+          "slug": "fzzy-config",
+          "name": "Fzzy Config",
+          "category": "Core",
+          "version": "0.7.7+1.21",
+          "filename": "fzzy_config-0.7.7+1.21.jar",
+          "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar",
+          "sha1": "5e96a2f5b0a26417c7f10f5bdbeaa62ec4ec4cd9",
+          "size": 2387721,
+          "enabled": true
+        },
+        {
+          "slug": "resourceful-config",
+          "name": "Resourceful Config",
+          "category": "Core",
+          "version": "3.0.11",
+          "filename": "resourcefulconfig-fabric-1.21-3.0.11.jar",
+          "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/dQh99ERC/resourcefulconfig-fabric-1.21-3.0.11.jar",
+          "sha1": "f6a0df7cf464d1c94458ef075bead82033add9c9",
+          "size": 345396,
+          "enabled": true
+        },
+        {
           "slug": "sodium",
           "name": "Sodium",
           "category": "Performance",
@@ -156,6 +189,17 @@
           "enabled": true
         },
         {
+          "slug": "moreculling",
+          "name": "MoreCulling",
+          "category": "Performance",
+          "version": "1.0.11",
+          "filename": "moreculling-fabric-1.21.1-1.0.11.jar",
+          "url": "https://cdn.modrinth.com/data/51shyZVL/versions/zze1l7gB/moreculling-fabric-1.21.1-1.0.11.jar",
+          "sha1": "f962d360322dbc37146bf32391f80bef0d3491f3",
+          "size": 333742,
+          "enabled": true
+        },
+        {
           "slug": "modernfix",
           "name": "ModernFix",
           "category": "Performance",
@@ -178,6 +222,28 @@
           "enabled": true
         },
         {
+          "slug": "c2me-fabric",
+          "name": "C2ME",
+          "category": "Performance",
+          "version": "0.4.0-alpha.0.30+1.21.1",
+          "filename": "c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar",
+          "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/KxcgERSN/c2me-fabric-mc1.21.1-0.4.0-alpha.0.30.jar",
+          "sha1": "7ce266eb1d7ff617751ed1f0ebb203662ed641b3",
+          "size": 3810456,
+          "enabled": true
+        },
+        {
+          "slug": "vmp-fabric",
+          "name": "VMP",
+          "category": "Performance",
+          "version": "0.2.0+beta.7.173+1.21.1",
+          "filename": "vmp-fabric-mc1.21.1-0.2.0+beta.7.173-all.jar",
+          "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/aRVxsHdL/vmp-fabric-mc1.21.1-0.2.0%2Bbeta.7.173-all.jar",
+          "sha1": "e294320634a6464c296c0319d3c7c3a110704cd7",
+          "size": 432140,
+          "enabled": true
+        },
+        {
           "slug": "debugify",
           "name": "Debugify",
           "category": "Performance",
@@ -197,6 +263,39 @@
           "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/lLMGPiZe/language-reload-1.7.6%2B1.21.1.jar",
           "sha1": "95c1266f43e330d4848dcf2e11a6be98a8990ce5",
           "size": 75091,
+          "enabled": true
+        },
+        {
+          "slug": "cull-fewer-leaves",
+          "name": "Cull Fewer Leaves",
+          "category": "Performance",
+          "version": "1.1.2",
+          "filename": "cull-fewer-leaves-1.1.2+1.21.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/alhWWxax/versions/JievKHE3/cull-fewer-leaves-1.1.2%2B1.21.1-fabric.jar",
+          "sha1": "051d1f68f533fdf4e9813a7c701006dbff442263",
+          "size": 412421,
+          "enabled": true
+        },
+        {
+          "slug": "rsls",
+          "name": "Raise Sound Limit",
+          "category": "Performance",
+          "version": "1.1.18",
+          "filename": "rsls-1.1.18.jar",
+          "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/MWXnQCz9/rsls-1.1.18.jar",
+          "sha1": "55e22f60e0a0c9adc0538a0a6156a62659feb79b",
+          "size": 60124,
+          "enabled": true
+        },
+        {
+          "slug": "fast-ip-ping",
+          "name": "Fast IP Ping",
+          "category": "Performance",
+          "version": "v1.0.13-mc1.21.1-fabric",
+          "filename": "fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/2mnTqHwL/fast-ip-ping-v1.0.13-mc1.21.1-fabric.jar",
+          "sha1": "e844b5bdd684a95080cc7037542cb2f7e2a4da4c",
+          "size": 10203,
           "enabled": true
         },
         {
@@ -299,6 +398,17 @@
           "enabled": true
         },
         {
+          "slug": "animatica",
+          "name": "Animatica",
+          "category": "Visuals",
+          "version": "0.6.1+1.21",
+          "filename": "animatica-0.6.1+1.21.jar",
+          "url": "https://cdn.modrinth.com/data/PRN43VSY/versions/LHBm6fEV/animatica-0.6.1%2B1.21.jar",
+          "sha1": "fd805fa03e25013b9fe824bf43f7d8a90f565c84",
+          "size": 71502,
+          "enabled": true
+        },
+        {
           "slug": "blur-plus",
           "name": "Blur+",
           "category": "Visuals",
@@ -307,6 +417,39 @@
           "url": "https://cdn.modrinth.com/data/NK39zBp2/versions/taOcLRVr/blur-fabric-6.4.1%2B1.21.1.jar",
           "sha1": "f23a033191ade9179f77ce3c1364acec6bc32825",
           "size": 214396,
+          "enabled": true
+        },
+        {
+          "slug": "visuality",
+          "name": "Visuality",
+          "category": "Visuals",
+          "version": "0.7.7+1.21",
+          "filename": "visuality-0.7.7+1.21.jar",
+          "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/dhKbgdIb/visuality-0.7.7%2B1.21.jar",
+          "sha1": "8d239710c1c1983d780ad04686c3c3d0d1b1585e",
+          "size": 79452,
+          "enabled": true
+        },
+        {
+          "slug": "smooth-skies",
+          "name": "Smooth Skies",
+          "category": "Visuals",
+          "version": "2.10.4",
+          "filename": "smoothskies-2.10.4+1.20.4-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uvlgIwBD/versions/EPyvwqRm/smoothskies-2.10.4%2B1.20.4-fabric.jar",
+          "sha1": "95542de62422c94840eb87d78fc71d037566d45c",
+          "size": 114317,
+          "enabled": true
+        },
+        {
+          "slug": "bobby",
+          "name": "Bobby (Distant Chunks)",
+          "category": "Visuals",
+          "version": "5.2.4.1+mc1.21",
+          "filename": "bobby-5.2.4.1+mc1.21.jar",
+          "url": "https://cdn.modrinth.com/data/M08ruV16/versions/a8r0n94h/bobby-5.2.4.1%2Bmc1.21.jar",
+          "sha1": "6f79364441347b59ccdfd224da5f894c0179330b",
+          "size": 863337,
           "enabled": true
         },
         {
@@ -321,6 +464,28 @@
           "enabled": true
         },
         {
+          "slug": "dynamiccrosshair",
+          "name": "Dynamic Crosshair",
+          "category": "PvP",
+          "version": "9.11+1.21.1-fabric",
+          "filename": "dynamiccrosshair-9.11+1.21.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/ZcR9weSm/versions/ubTNYZuL/dynamiccrosshair-9.11%2B1.21.1-fabric.jar",
+          "sha1": "bc409ae6b7d845f1f1b974fe8448cda540251d7b",
+          "size": 512191,
+          "enabled": true
+        },
+        {
+          "slug": "better-third-person",
+          "name": "Better Third Person",
+          "category": "PvP",
+          "version": "1.9.0",
+          "filename": "BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+          "url": "https://cdn.modrinth.com/data/G1s2WpNo/versions/QZTn8cTa/BetterThirdPerson-Fabric-1.21-1.9.0.jar",
+          "sha1": "ea0dd2747e5d52d1b64dd29498e59602e79d9b69",
+          "size": 52188,
+          "enabled": true
+        },
+        {
           "slug": "ukus-armor-hud",
           "name": "uku's Armor HUD",
           "category": "HUD",
@@ -329,6 +494,17 @@
           "url": "https://cdn.modrinth.com/data/wF189hn9/versions/KvfhcyfG/ukus-armor-hud-0.5.1%2Bmc1.21.jar",
           "sha1": "2a0c0af49229239403058104010cac5675458658",
           "size": 31182,
+          "enabled": true
+        },
+        {
+          "slug": "detail-armor-bar",
+          "name": "Detail Armor Bar",
+          "category": "HUD",
+          "version": "2.6.3+1.21.1-fabric",
+          "filename": "DetailArmorBar-2.6.3+1.21.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/hAt6ty93/versions/VskXKXjg/DetailArmorBar-2.6.3%2B1.21.1-fabric.jar",
+          "sha1": "0f86e598bdda17c9aa989bfd4d7ec652da58cfc9",
+          "size": 52795,
           "enabled": true
         },
         {
@@ -453,6 +629,28 @@
           "enabled": true
         },
         {
+          "slug": "smooth-scrolling-refurbished",
+          "name": "Smooth Scrolling",
+          "category": "QoL",
+          "version": "1.1.4",
+          "filename": "SmoothScrollingRefurbished+1.21-1.1.4.jar",
+          "url": "https://cdn.modrinth.com/data/trr0scVt/versions/on1U2T4V/SmoothScrollingRefurbished%2B1.21-1.1.4.jar",
+          "sha1": "357bc636280fde788787ac58030d45295b8ef3ba",
+          "size": 10570,
+          "enabled": true
+        },
+        {
+          "slug": "confirm-disconnect",
+          "name": "Confirm Disconnect",
+          "category": "QoL",
+          "version": "1.1.7",
+          "filename": "confirmdisconnect-1.1.7+1.21.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/qyu2y7wG/versions/nO89FW98/confirmdisconnect-1.1.7%2B1.21.1-fabric.jar",
+          "sha1": "f20ed46bfaf1ffac1b4596385700f27067d5b56b",
+          "size": 153443,
+          "enabled": true
+        },
+        {
           "slug": "resourcify",
           "name": "Resourcify",
           "category": "QoL",
@@ -461,6 +659,17 @@
           "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/phJemNbB/Resourcify%20%281.21.1-fabric%29-1.8.10.jar",
           "sha1": "86d97e674a57ff93c18ea9d8846edb7032bdd872",
           "size": 2980900,
+          "enabled": true
+        },
+        {
+          "slug": "enchantment-descriptions",
+          "name": "Enchantment Descriptions",
+          "category": "QoL",
+          "version": "21.1.11",
+          "filename": "enchdesc-fabric-1.21.1-21.1.11.jar",
+          "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/NBccO5gj/enchdesc-fabric-1.21.1-21.1.11.jar",
+          "sha1": "48c19ec3c55819bb2df4ceef34a7c5caa5e6e699",
+          "size": 84229,
           "enabled": true
         },
         {
@@ -521,8 +730,8 @@
       "name": "1.21.11 Fabric",
       "mcVersion": "1.21.11",
       "loader": "Fabric",
-      "mrpack": "KushuClient-1.21.11-Fabric-1.1.0.mrpack",
-      "modsCount": 41,
+      "mrpack": "KushuClient-1.21.11-Fabric-1.2.0.mrpack",
+      "modsCount": 57,
       "shadersCount": 3,
       "mods": [
         {
@@ -603,6 +812,39 @@
           "enabled": true
         },
         {
+          "slug": "midnightlib",
+          "name": "MidnightLib",
+          "category": "Core",
+          "version": "1.10.1+1.21.11-fabric",
+          "filename": "midnightlib-fabric-1.10.1+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/codAaoxh/versions/haUFhRWi/midnightlib-fabric-1.10.1%2B1.21.11.jar",
+          "sha1": "3b1e437e10140f8b063411504e9c466f51e3a5a4",
+          "size": 65675,
+          "enabled": true
+        },
+        {
+          "slug": "fzzy-config",
+          "name": "Fzzy Config",
+          "category": "Core",
+          "version": "0.7.7+1.21.11",
+          "filename": "fzzy_config-0.7.7+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/5SSZmpdx/fzzy_config-0.7.7%2B1.21.11.jar",
+          "sha1": "cebe57ede484715d8e95314933ee27a37df4a237",
+          "size": 2393199,
+          "enabled": true
+        },
+        {
+          "slug": "resourceful-config",
+          "name": "Resourceful Config",
+          "category": "Core",
+          "version": "3.11.3",
+          "filename": "ResourcefulConfig-fabric-1.21.11-3.11.3.jar",
+          "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/8bR7M6K7/ResourcefulConfig-fabric-1.21.11-3.11.3.jar",
+          "sha1": "d4654702f7cdfcb3fcc62c6e84e397d19dda3044",
+          "size": 438618,
+          "enabled": true
+        },
+        {
           "slug": "sodium",
           "name": "Sodium",
           "category": "Performance",
@@ -669,6 +911,17 @@
           "enabled": true
         },
         {
+          "slug": "moreculling",
+          "name": "MoreCulling",
+          "category": "Performance",
+          "version": "1.6.2",
+          "filename": "moreculling-fabric-1.21.11-1.6.2.jar",
+          "url": "https://cdn.modrinth.com/data/51shyZVL/versions/wOzykoLV/moreculling-fabric-1.21.11-1.6.2.jar",
+          "sha1": "11a929de62650cc536244d4c2ba889fa84c1c0f2",
+          "size": 340975,
+          "enabled": true
+        },
+        {
           "slug": "scalablelux",
           "name": "ScalableLux",
           "category": "Performance",
@@ -677,6 +930,28 @@
           "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/PV9KcrYQ/ScalableLux-0.1.6%2Bfabric.c25518a-all.jar",
           "sha1": "9df93ab6442fa374c17fab6b5181fe2c215d9d5b",
           "size": 182846,
+          "enabled": true
+        },
+        {
+          "slug": "c2me-fabric",
+          "name": "C2ME",
+          "category": "Performance",
+          "version": "0.3.6.0.0",
+          "filename": "c2me-fabric-mc1.21.11-0.3.6.0.0.jar",
+          "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/olrVZpJd/c2me-fabric-mc1.21.11-0.3.6.0.0.jar",
+          "sha1": "587f9a3d9e4591e8e1a1c3eda61ed2f7bfa5dc46",
+          "size": 4687147,
+          "enabled": true
+        },
+        {
+          "slug": "vmp-fabric",
+          "name": "VMP",
+          "category": "Performance",
+          "version": "0.2.0+beta.7.228+1.21.11",
+          "filename": "vmp-fabric-mc1.21.11-0.2.0+beta.7.228-all.jar",
+          "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/UewvbtTL/vmp-fabric-mc1.21.11-0.2.0%2Bbeta.7.228-all.jar",
+          "sha1": "ab7db9f5fed2238045ab1a979b7b7634376bd9b2",
+          "size": 414882,
           "enabled": true
         },
         {
@@ -699,6 +974,39 @@
           "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/rJRsdV10/language-reload-1.7.7%2B1.21.11.jar",
           "sha1": "eb4bca721845c31d76e5105f3161ccad2d7ec57e",
           "size": 77177,
+          "enabled": true
+        },
+        {
+          "slug": "cull-fewer-leaves",
+          "name": "Cull Fewer Leaves",
+          "category": "Performance",
+          "version": "1.1.2",
+          "filename": "cull-fewer-leaves-1.1.2+1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/alhWWxax/versions/wV9V8Iww/cull-fewer-leaves-1.1.2%2B1.21.11-fabric.jar",
+          "sha1": "de9ddf108622b1b517f575dff5d7ebbd152cf47b",
+          "size": 410006,
+          "enabled": true
+        },
+        {
+          "slug": "rsls",
+          "name": "Raise Sound Limit",
+          "category": "Performance",
+          "version": "1.1.18",
+          "filename": "rsls-1.1.18.jar",
+          "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/MWXnQCz9/rsls-1.1.18.jar",
+          "sha1": "55e22f60e0a0c9adc0538a0a6156a62659feb79b",
+          "size": 60124,
+          "enabled": true
+        },
+        {
+          "slug": "fast-ip-ping",
+          "name": "Fast IP Ping",
+          "category": "Performance",
+          "version": "v1.0.13-mc1.21.11-fabric",
+          "filename": "fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/dYg9oNId/fast-ip-ping-v1.0.13-mc1.21.11-fabric.jar",
+          "sha1": "f5362e0dc0069a0087ac0ed966335e479f7a445a",
+          "size": 10204,
           "enabled": true
         },
         {
@@ -812,6 +1120,39 @@
           "enabled": true
         },
         {
+          "slug": "visuality",
+          "name": "Visuality",
+          "category": "Visuals",
+          "version": "0.7.13+1.21.11",
+          "filename": "visuality-0.7.13+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/6vzUj4RD/visuality-0.7.13%2B1.21.11.jar",
+          "sha1": "1b40880769e72a419562bc072ac1bccf152275e6",
+          "size": 82033,
+          "enabled": true
+        },
+        {
+          "slug": "smooth-skies",
+          "name": "Smooth Skies",
+          "category": "Visuals",
+          "version": "2.10.13",
+          "filename": "smoothskies-2.10.13+1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uvlgIwBD/versions/R9rZFrBP/smoothskies-2.10.13%2B1.21.11-fabric.jar",
+          "sha1": "c9afb4da58497312db3f4fbfb0d9fecf3f797a3e",
+          "size": 136771,
+          "enabled": true
+        },
+        {
+          "slug": "bobby",
+          "name": "Bobby (Distant Chunks)",
+          "category": "Visuals",
+          "version": "5.2.11.1+mc1.21.11",
+          "filename": "bobby-5.2.11.1+mc1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/M08ruV16/versions/ZwOXWoVI/bobby-5.2.11.1%2Bmc1.21.11.jar",
+          "sha1": "cce5a11090510e4d81e9954e5e53d1e05cc4540c",
+          "size": 872033,
+          "enabled": true
+        },
+        {
           "slug": "freelook",
           "name": "Freelook (Alt 360\u00b0)",
           "category": "PvP",
@@ -820,6 +1161,17 @@
           "url": "https://cdn.modrinth.com/data/g4pR0Fmy/versions/elzgeThs/freelook-1.2.8.jar",
           "sha1": "5f2352446c497c371834fdbea8f39d8dff229625",
           "size": 40926,
+          "enabled": true
+        },
+        {
+          "slug": "dynamiccrosshair",
+          "name": "Dynamic Crosshair",
+          "category": "PvP",
+          "version": "9.11+1.21.11-fabric",
+          "filename": "dynamiccrosshair-9.11+1.21.11-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/ZcR9weSm/versions/9p0w9Gon/dynamiccrosshair-9.11%2B1.21.11-fabric.jar",
+          "sha1": "c0a65e9693354dd6308c158f8a0873ee397da1ca",
+          "size": 512139,
           "enabled": true
         },
         {
@@ -955,6 +1307,28 @@
           "enabled": true
         },
         {
+          "slug": "smooth-scrolling-refurbished",
+          "name": "Smooth Scrolling",
+          "category": "QoL",
+          "version": "1.5.2",
+          "filename": "SmoothScrollingRefurbished+1.21.10-1.5.2.jar",
+          "url": "https://cdn.modrinth.com/data/trr0scVt/versions/yiMsYIAw/SmoothScrollingRefurbished%2B1.21.10-1.5.2.jar",
+          "sha1": "c82d755a9142267b3dea5e03ad7be3280c293b98",
+          "size": 10669,
+          "enabled": true
+        },
+        {
+          "slug": "confirm-disconnect",
+          "name": "Confirm Disconnect",
+          "category": "QoL",
+          "version": "1.1.7",
+          "filename": "confirmdisconnect-1.1.7+1.21.10-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/qyu2y7wG/versions/nnX0WSow/confirmdisconnect-1.1.7%2B1.21.10-fabric.jar",
+          "sha1": "ab80166b9b721c7a156fd6d8514feaffdcd602d0",
+          "size": 153466,
+          "enabled": true
+        },
+        {
           "slug": "resourcify",
           "name": "Resourcify",
           "category": "QoL",
@@ -963,6 +1337,17 @@
           "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/aSAk4Nks/Resourcify%20%281.21.11-fabric%29-1.8.10.jar",
           "sha1": "353c94669e34aaf7c1910de9ae99e9db508dec2d",
           "size": 3002332,
+          "enabled": true
+        },
+        {
+          "slug": "enchantment-descriptions",
+          "name": "Enchantment Descriptions",
+          "category": "QoL",
+          "version": "21.11.2",
+          "filename": "enchdesc-fabric-1.21.11-21.11.2.jar",
+          "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/NvvMHtHw/enchdesc-fabric-1.21.11-21.11.2.jar",
+          "sha1": "4b3b3151a64170435294e3939b4e120328b9c9ea",
+          "size": 82178,
           "enabled": true
         },
         {
@@ -1012,8 +1397,8 @@
       "name": "26.2 Fabric",
       "mcVersion": "26.2",
       "loader": "Fabric",
-      "mrpack": "KushuClient-26.2-Fabric-1.1.0.mrpack",
-      "modsCount": 41,
+      "mrpack": "KushuClient-26.2-Fabric-1.2.0.mrpack",
+      "modsCount": 57,
       "shadersCount": 3,
       "mods": [
         {
@@ -1094,25 +1479,58 @@
           "enabled": true
         },
         {
+          "slug": "midnightlib",
+          "name": "MidnightLib",
+          "category": "Core",
+          "version": "1.10.1+26.2-fabric",
+          "filename": "midnightlib-fabric-1.10.1+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/codAaoxh/versions/DhKqg0Y8/midnightlib-fabric-1.10.1%2B26.2.jar",
+          "sha1": "25faf557bce5680275bbd4054d788439d543d4d5",
+          "size": 66569,
+          "enabled": true
+        },
+        {
+          "slug": "fzzy-config",
+          "name": "Fzzy Config",
+          "category": "Core",
+          "version": "0.7.7+26.2",
+          "filename": "fzzy_config-0.7.7+26.2.jar",
+          "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/tZ4vc79R/fzzy_config-0.7.7%2B26.2.jar",
+          "sha1": "0edaa24407199f73895550a027455df6012c368b",
+          "size": 2395514,
+          "enabled": true
+        },
+        {
+          "slug": "resourceful-config",
+          "name": "Resourceful Config",
+          "category": "Core",
+          "version": "5.0.1",
+          "filename": "ResourcefulConfig-5.0.1.jar",
+          "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/WcCx1Mqe/ResourcefulConfig-5.0.1.jar",
+          "sha1": "d2047e86f38f83bbacefd26deda233b975057836",
+          "size": 444767,
+          "enabled": true
+        },
+        {
           "slug": "sodium",
           "name": "Sodium",
           "category": "Performance",
-          "version": "mc26.2-0.9.4-fabric",
-          "filename": "sodium-fabric-0.9.4+mc26.2.jar",
-          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/ptevCkYt/sodium-fabric-0.9.4%2Bmc26.2.jar",
-          "sha1": "194d95478968b87588c45621b9c3ba4e8cadb40b",
-          "size": 1919209,
+          "version": "mc26.2-0.9.2-fabric",
+          "filename": "sodium-fabric-0.9.2+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar",
+          "sha1": "62a70961a5b3e06938e06ab5f2dc4c5a51cf3323",
+          "size": 1885572,
           "enabled": true
         },
         {
           "slug": "sodium-extra",
           "name": "Sodium Extra",
           "category": "Performance",
-          "version": "mc26.2-0.9.6+fabric",
-          "filename": "sodium-extra-fabric-0.9.6+mc26.2.jar",
-          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/JLwO95QA/sodium-extra-fabric-0.9.6%2Bmc26.2.jar",
-          "sha1": "b5eaa6f0007473c9fee1c6fad00f7056aed76e98",
-          "size": 502171,
+          "version": "mc26.2-0.9.5+fabric",
+          "filename": "sodium-extra-fabric-0.9.5+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/GJjGKm2A/sodium-extra-fabric-0.9.5%2Bmc26.2.jar",
+          "sha1": "ac099861fd861f5de2b62501f9c3c07ee81c5046",
+          "size": 502161,
           "enabled": true
         },
         {
@@ -1160,6 +1578,17 @@
           "enabled": true
         },
         {
+          "slug": "moreculling",
+          "name": "MoreCulling",
+          "category": "Performance",
+          "version": "1.8.2",
+          "filename": "moreculling-fabric-26.2-1.8.2.jar",
+          "url": "https://cdn.modrinth.com/data/51shyZVL/versions/Qc7V2eKG/moreculling-fabric-26.2-1.8.2.jar",
+          "sha1": "0c84eb55036d82e34b329658c481fd8b84c6f0e1",
+          "size": 364112,
+          "enabled": true
+        },
+        {
           "slug": "scalablelux",
           "name": "ScalableLux",
           "category": "Performance",
@@ -1168,6 +1597,28 @@
           "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/FuGn0NlI/ScalableLux-0.2.1%2Bfabric.2b08348-all.jar",
           "sha1": "4f04d101866a35a50c713efec7181a33f9f657e2",
           "size": 183405,
+          "enabled": true
+        },
+        {
+          "slug": "c2me-fabric",
+          "name": "C2ME",
+          "category": "Performance",
+          "version": "0.4.1-beta.1.0+26.2",
+          "filename": "c2me-fabric-mc26.2-0.4.1-beta.1.0.jar",
+          "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/hfq4dPFH/c2me-fabric-mc26.2-0.4.1-beta.1.0.jar",
+          "sha1": "284370db4ccf66653de0d250f4b990f4ed41fe1f",
+          "size": 3775368,
+          "enabled": true
+        },
+        {
+          "slug": "vmp-fabric",
+          "name": "VMP",
+          "category": "Performance",
+          "version": "0.2.0+beta.7.237+26.2",
+          "filename": "vmp-fabric-mc26.2-0.2.0+beta.7.237-all.jar",
+          "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/HvWbv5xG/vmp-fabric-mc26.2-0.2.0%2Bbeta.7.237-all.jar",
+          "sha1": "cb8bb53e94dcc87b18f738e5b1149dda5fe2631b",
+          "size": 410793,
           "enabled": true
         },
         {
@@ -1190,6 +1641,39 @@
           "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/doGx6rSt/language-reload-1.7.8%2B26.2.jar",
           "sha1": "3d5a85a0804aef395d3dffb0ee69acf634f4464c",
           "size": 79500,
+          "enabled": true
+        },
+        {
+          "slug": "cull-fewer-leaves",
+          "name": "Cull Fewer Leaves",
+          "category": "Performance",
+          "version": "1.1.3",
+          "filename": "cull-fewer-leaves-1.1.3+26.1-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/alhWWxax/versions/i9qer0In/cull-fewer-leaves-1.1.3%2B26.1-fabric.jar",
+          "sha1": "9dec64b499fa598b4e324224c02786eb436e0a3e",
+          "size": 408514,
+          "enabled": true
+        },
+        {
+          "slug": "rsls",
+          "name": "Raise Sound Limit",
+          "category": "Performance",
+          "version": "1.3.1",
+          "filename": "rsls-1.3.1.jar",
+          "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/e0gAp54t/rsls-1.3.1.jar",
+          "sha1": "e54000550339699f4c93947d277cf8b12fa1f4f4",
+          "size": 51743,
+          "enabled": true
+        },
+        {
+          "slug": "fast-ip-ping",
+          "name": "Fast IP Ping",
+          "category": "Performance",
+          "version": "v1.0.13-mc26.2",
+          "filename": "fast-ip-ping-v1.0.13-mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/3wsfZPOy/fast-ip-ping-v1.0.13-mc26.2.jar",
+          "sha1": "3445a53d43fecb52c61120f1b15dc069c1cb9863",
+          "size": 11321,
           "enabled": true
         },
         {
@@ -1303,6 +1787,39 @@
           "enabled": true
         },
         {
+          "slug": "visuality",
+          "name": "Visuality",
+          "category": "Visuals",
+          "version": "0.7.15+26.3",
+          "filename": "visuality-0.7.15+26.3.jar",
+          "url": "https://cdn.modrinth.com/data/rI0hvYcd/versions/BNe9kpJ7/visuality-0.7.15%2B26.3.jar",
+          "sha1": "9c6c1554114150464716b8a82da8a8872ea3db8e",
+          "size": 81970,
+          "enabled": true
+        },
+        {
+          "slug": "smooth-skies",
+          "name": "Smooth Skies",
+          "category": "Visuals",
+          "version": "2.12.2",
+          "filename": "smoothskies-2.12.2+26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/uvlgIwBD/versions/ZMvSQUef/smoothskies-2.12.2%2B26.2-fabric.jar",
+          "sha1": "bec0d503f15a7c2b113ce6694d804fc318050f68",
+          "size": 20862,
+          "enabled": true
+        },
+        {
+          "slug": "bobby",
+          "name": "Bobby (Distant Chunks)",
+          "category": "Visuals",
+          "version": "5.2.15+mc26.2",
+          "filename": "bobby-5.2.15+mc26.2.jar",
+          "url": "https://cdn.modrinth.com/data/M08ruV16/versions/KLiFVFju/bobby-5.2.15%2Bmc26.2.jar",
+          "sha1": "7acb26634632894b95ef09c06503c7cc8f04b90b",
+          "size": 867357,
+          "enabled": true
+        },
+        {
           "slug": "freelook",
           "name": "Freelook (Alt 360\u00b0)",
           "category": "PvP",
@@ -1311,6 +1828,17 @@
           "url": "https://cdn.modrinth.com/data/g4pR0Fmy/versions/9GlGVJQl/freelook-1.4.3.jar",
           "sha1": "c759ac09ef059240e873636a2e8dc0c9d5129759",
           "size": 43764,
+          "enabled": true
+        },
+        {
+          "slug": "dynamiccrosshair",
+          "name": "Dynamic Crosshair",
+          "category": "PvP",
+          "version": "9.16+26.2-fabric",
+          "filename": "dynamiccrosshair-9.16+26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/ZcR9weSm/versions/SUNhXLjz/dynamiccrosshair-9.16%2B26.2-fabric.jar",
+          "sha1": "f0afe1d5b94a6275adeaf6f7924941c74aa4bab9",
+          "size": 532790,
           "enabled": true
         },
         {
@@ -1446,6 +1974,28 @@
           "enabled": true
         },
         {
+          "slug": "smooth-scrolling-refurbished",
+          "name": "Smooth Scrolling",
+          "category": "QoL",
+          "version": "1.9.0",
+          "filename": "SmoothScrollingRefurbished+26.2-1.9.0.jar",
+          "url": "https://cdn.modrinth.com/data/trr0scVt/versions/yVuBwfhm/SmoothScrollingRefurbished%2B26.2-1.9.0.jar",
+          "sha1": "f61b7eb47e4fb895600dbff679bd1d1bf57e901a",
+          "size": 22512,
+          "enabled": true
+        },
+        {
+          "slug": "confirm-disconnect",
+          "name": "Confirm Disconnect",
+          "category": "QoL",
+          "version": "1.1.10",
+          "filename": "confirmdisconnect-1.1.10+26.2-fabric.jar",
+          "url": "https://cdn.modrinth.com/data/qyu2y7wG/versions/Y6aBQEPp/confirmdisconnect-1.1.10%2B26.2-fabric.jar",
+          "sha1": "3553214ad888a707f7eda0bd411d5ab93152d8c4",
+          "size": 36457,
+          "enabled": true
+        },
+        {
           "slug": "resourcify",
           "name": "Resourcify",
           "category": "QoL",
@@ -1454,6 +2004,17 @@
           "url": "https://cdn.modrinth.com/data/RLzHAoZe/versions/HLq0upBH/Resourcify%20%2826.2-fabric%29-1.8.10.jar",
           "sha1": "0414b8eb681e341c0b0cad78828f198899a53c68",
           "size": 2904323,
+          "enabled": true
+        },
+        {
+          "slug": "enchantment-descriptions",
+          "name": "Enchantment Descriptions",
+          "category": "QoL",
+          "version": "26.2.0.2",
+          "filename": "EnchantmentDescriptions-fabric-MC26.2-26.2.0.2.jar",
+          "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/PTAK0HD2/EnchantmentDescriptions-fabric-MC26.2-26.2.0.2.jar",
+          "sha1": "ad9b48d1bcc7944a3667ed4962159150c9c9032a",
+          "size": 81821,
           "enabled": true
         },
         {
