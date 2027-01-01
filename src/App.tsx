@@ -569,7 +569,7 @@ export default function App() {
                 KeshavMC — Profiles &amp; Server Lookup
               </h2>
               <p className="text-xs text-slate-400">
-                Free NameMC-style lookup powered by PlayerDB, MC-Heads &amp; MCSrvStat.
+                Free NameMC-style lookup powered by PlayerDB, VZGE 3D Renders &amp; MCSrvStat.
               </p>
             </div>
 
@@ -595,7 +595,7 @@ export default function App() {
                   <div className="flex gap-4 rounded-xl border border-slate-700/40 bg-[#050b18]/80 p-4">
                     <div className="relative flex h-44 w-28 shrink-0 items-center justify-center rounded-lg bg-[#081229]">
                       <img
-                        src={`https://mc-heads.net/body/${lookupPlayer.id}/right`}
+                        src={`https://vzge.me/full/384/${lookupPlayer.raw_id}`}
                         alt={lookupPlayer.username}
                         className="h-36 object-contain"
                       />
@@ -618,7 +618,7 @@ export default function App() {
                     <div className="min-w-0 flex-1 space-y-2.5">
                       <div className="flex items-center gap-2.5">
                         <img
-                          src={`https://mc-heads.net/avatar/${lookupPlayer.id}/40`}
+                          src={`https://vzge.me/face/64/${lookupPlayer.raw_id}`}
                           alt=""
                           className="h-8 w-8 rounded-md border border-sky-400/30"
                         />
