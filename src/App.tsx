@@ -19,7 +19,22 @@ import {
 } from 'lucide-react';
 import { CLIENT_CONFIG } from './config';
 
-type Tab = 'home' | 'versions' | 'mods' | 'settings';
+type Tab = 'home' | 'versions' | 'mods' | 'profiles' | 'settings';
+
+interface LookedUpPlayer {
+  username: string;
+  id: string;
+  raw_id: string;
+}
+
+interface LookedUpServer {
+  hostname: string;
+  online: boolean;
+  playersOnline: number;
+  playersMax: number;
+  version: string;
+  motd: string;
+}
 
 interface ManifestMod {
   slug: string;
@@ -86,6 +101,15 @@ export default function App() {
   const [searchQuery, setSearchQuery] = useState('');
   const [searchResults, setSearchResults] = useState<ModrinthHit[]>([]);
   const [searching, setSearching] = useState(false);
+
+  // Free KeshavMC (NameMC-style) player & server lookup
+  const [lookupInput, setLookupInput] = useState('Notch');
+  const [lookupPlayer, setLookupPlayer] = useState<LookedUpPlayer | null>(null);
+  const [lookingUp, setLookingUp] = useState(false);
+  const [previewCape, setPreviewCape] = useState<'none' | 'electric' | 'midnight' | 'obsidian'>('none');
+  const [serverInput, setServerInput] = useState('mc.hypixel.net');
+  const [serverInfo, setServerInfo] = useState<LookedUpServer | null>(null);
+  const [checkingServer, setCheckingServer] = useState(false);
 
   const toast = (msg: string) => {
     setStatusMsg(msg);
@@ -173,10 +197,62 @@ export default function App() {
     toast(`Added ${hit.title} to ${selected.name}!`);
   };
 
+  const handleLookupPlayer = async (e?: React.FormEvent, override?: string) => {
+    e?.preventDefault();
+    const target = (override ?? lookupInput).trim();
+    if (!target) return;
+    setLookupInput(target);
+    setLookingUp(true);
+    try {
+      const res = await fetch(`https://playerdb.co/api/player/minecraft/${encodeURIComponent(target)}`);
+      const data = await res.json();
+      if (!data?.success || !data?.data?.player) {
+        setLookupPlayer(null);
+        toast(`Player "${target}" not found.`);
+        return;
+      }
+      const p = data.data.player;
+      setLookupPlayer({
+        username: p.username,
+        id: p.id,
+        raw_id: p.raw_id || p.id.replace(/-/g, ''),
+      });
+    } catch {
+      toast('Could not reach player lookup API.');
+    } finally {
+      setLookingUp(false);
+    }
+  };
+
+  const handleCheckServer = async (e?: React.FormEvent, override?: string) => {
+    e?.preventDefault();
+    const target = (override ?? serverInput).trim();
+    if (!target) return;
+    setServerInput(target);
+    setCheckingServer(true);
+    try {
+      const res = await fetch(`https://api.mcsrvstat.us/3/${encodeURIComponent(target)}`);
+      const d = await res.json();
+      setServerInfo({
+        hostname: d.hostname || target,
+        online: Boolean(d.online),
+        playersOnline: d.players?.online ?? 0,
+        playersMax: d.players?.max ?? 0,
+        version: d.version || 'n/a',
+        motd: Array.isArray(d.motd?.clean) ? d.motd.clean.join('\n') : 'No MOTD returned',
+      });
+    } catch {
+      toast('Could not reach server status API.');
+    } finally {
+      setCheckingServer(false);
+    }
+  };
+
   const navItems: { id: Tab; label: string; icon: React.ReactNode }[] = [
     { id: 'home', label: 'Home', icon: <Home className="h-4 w-4" /> },
     { id: 'versions', label: 'Versions', icon: <Layers className="h-4 w-4" /> },
     { id: 'mods', label: 'Mods', icon: <Blocks className="h-4 w-4" /> },
+    { id: 'profiles', label: 'KeshavMC', icon: <Search className="h-4 w-4" /> },
     { id: 'settings', label: 'Settings', icon: <Settings className="h-4 w-4" /> },
   ];
 
@@ -482,6 +558,167 @@ export default function App() {
                   </button>
                 </div>
               ))}
+            </div>
+          </div>
+        )}
+
+        {tab === 'profiles' && (
+          <div className="mx-auto max-w-5xl space-y-6">
+            <div>
+              <h2 className="font-display text-2xl font-bold text-white">
+                KeshavMC — Profiles &amp; Server Lookup
+              </h2>
+              <p className="text-xs text-slate-400">
+                Free NameMC-style lookup powered by PlayerDB, MC-Heads &amp; MCSrvStat.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+              <div className="glass-card space-y-4 rounded-2xl p-5">
+                <form onSubmit={handleLookupPlayer} className="flex gap-2">
+                  <input
+                    value={lookupInput}
+                    onChange={(e) => setLookupInput(e.target.value)}
+                    placeholder="Minecraft username..."
+                    className="flex-1 rounded-xl border border-slate-700/60 bg-[#060c1b] px-3.5 py-2 text-xs text-white outline-none focus:border-sky-400/50"
+                  />
+                  <button
+                    type="submit"
+                    disabled={lookingUp}
+                    className="cursor-pointer rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-blue-500 disabled:opacity-60"
+                  >
+                    {lookingUp ? '...' : 'Lookup'}
+                  </button>
+                </form>
+
+                {lookupPlayer ? (
+                  <div className="flex gap-4 rounded-xl border border-slate-700/40 bg-[#050b18]/80 p-4">
+                    <div className="relative flex h-44 w-28 shrink-0 items-center justify-center rounded-lg bg-[#081229]">
+                      <img
+                        src={`https://mc-heads.net/body/${lookupPlayer.id}/right`}
+                        alt={lookupPlayer.username}
+                        className="h-36 object-contain"
+                      />
+                      {previewCape !== 'none' && (
+                        <div
+                          className="absolute right-1.5 bottom-1.5 flex h-12 w-8 items-center justify-center rounded border border-white/25 text-[10px] font-bold text-white shadow-lg"
+                          style={{
+                            background:
+                              previewCape === 'electric'
+                                ? 'linear-gradient(160deg,#2563eb,#06b6d4)'
+                                : previewCape === 'midnight'
+                                ? 'linear-gradient(160deg,#050914,#1d4ed8 65%,#38bdf8)'
+                                : 'linear-gradient(160deg,#020617,#0f172a 60%,#1e3a8a)',
+                          }}
+                        >
+                          {previewCape === 'midnight' ? '✦' : 'K'}
+                        </div>
+                      )}
+                    </div>
+                    <div className="min-w-0 flex-1 space-y-2.5">
+                      <div className="flex items-center gap-2.5">
+                        <img
+                          src={`https://mc-heads.net/avatar/${lookupPlayer.id}/40`}
+                          alt=""
+                          className="h-8 w-8 rounded-md border border-sky-400/30"
+                        />
+                        <div className="truncate font-display text-base font-bold text-white">
+                          {lookupPlayer.username}
+                        </div>
+                      </div>
+                      <div className="rounded-lg bg-[#070f22] px-2.5 py-1.5 font-mono-tech text-[10px] text-sky-200 break-all">
+                        {lookupPlayer.id}
+                      </div>
+                      <div className="flex flex-wrap gap-1.5">
+                        {(['none', 'electric', 'midnight', 'obsidian'] as const).map((c) => (
+                          <button
+                            key={c}
+                            onClick={() => setPreviewCape(c)}
+                            className={`cursor-pointer rounded-md border px-2 py-1 text-[10px] font-semibold capitalize transition ${
+                              previewCape === c
+                                ? 'border-sky-400/60 bg-blue-600/30 text-white'
+                                : 'border-slate-700/60 bg-white/5 text-slate-400 hover:text-white'
+                            }`}
+                          >
+                            {c}
+                          </button>
+                        ))}
+                      </div>
+                      <button
+                        onClick={() => {
+                          navigator.clipboard?.writeText(lookupPlayer.id);
+                          toast('Copied UUID!');
+                        }}
+                        className="cursor-pointer rounded-lg border border-sky-400/30 bg-blue-500/10 px-3 py-1.5 text-[11px] font-semibold text-sky-300 transition hover:bg-blue-500/20"
+                      >
+                        Copy UUID
+                      </button>
+                    </div>
+                  </div>
+                ) : (
+                  <p className="text-xs text-slate-400">
+                    Search any Minecraft username to view their skin, UUID &amp; preview Keshav HD capes.
+                  </p>
+                )}
+              </div>
+
+              <div className="glass-card space-y-4 rounded-2xl p-5">
+                <form onSubmit={handleCheckServer} className="flex gap-2">
+                  <input
+                    value={serverInput}
+                    onChange={(e) => setServerInput(e.target.value)}
+                    placeholder="Server IP (e.g. mc.hypixel.net)..."
+                    className="flex-1 rounded-xl border border-slate-700/60 bg-[#060c1b] px-3.5 py-2 text-xs text-white outline-none focus:border-sky-400/50"
+                  />
+                  <button
+                    type="submit"
+                    disabled={checkingServer}
+                    className="cursor-pointer rounded-xl bg-blue-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-blue-500 disabled:opacity-60"
+                  >
+                    {checkingServer ? '...' : 'Check'}
+                  </button>
+                </form>
+
+                {serverInfo ? (
+                  <div className="space-y-3 rounded-xl border border-slate-700/40 bg-[#050b18]/80 p-4">
+                    <div className="flex items-center justify-between">
+                      <span className="font-display text-base font-bold text-white">
+                        {serverInfo.hostname}
+                      </span>
+                      <span
+                        className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold ${
+                          serverInfo.online
+                            ? 'bg-emerald-500/15 text-emerald-300'
+                            : 'bg-red-500/15 text-red-300'
+                        }`}
+                      >
+                        {serverInfo.online ? 'ONLINE' : 'OFFLINE'}
+                      </span>
+                    </div>
+                    <pre className="rounded-lg bg-[#070f22] p-2.5 font-mono-tech text-[10px] whitespace-pre-wrap text-slate-300">
+                      {serverInfo.motd}
+                    </pre>
+                    <div className="grid grid-cols-2 gap-2 text-xs">
+                      <div className="rounded-lg bg-[#070f22] p-2 text-center">
+                        <div className="font-bold text-white">
+                          {serverInfo.playersOnline} / {serverInfo.playersMax}
+                        </div>
+                        <div className="text-[10px] text-slate-400">Players</div>
+                      </div>
+                      <div className="rounded-lg bg-[#070f22] p-2 text-center">
+                        <div className="truncate font-bold text-white">
+                          {serverInfo.version}
+                        </div>
+                        <div className="text-[10px] text-slate-400">Version</div>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <p className="text-xs text-slate-400">
+                    Check live online status, player count &amp; MOTD for any Minecraft server.
+                  </p>
+                )}
+              </div>
             </div>
           </div>
         )}
